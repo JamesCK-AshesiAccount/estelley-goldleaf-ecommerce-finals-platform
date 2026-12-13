@@ -26,7 +26,8 @@ if ($requestPath !== '/webhooks/paystack') Security::startSession();
 header('Content-Type: text/html; charset=UTF-8');
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: strict-origin-when-cross-origin');
-header("Content-Security-Policy: default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'");
+// I used AI to help diagnose the browser policy: Paystack's validated checkout redirect needs this specific HTTPS form destination.
+header("Content-Security-Policy: default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'self'; form-action 'self' https://checkout.paystack.com; frame-ancestors 'none'");
 $router = new Router();
 $experienceRoutes=require dirname(__DIR__).'/routes/experience.php';
 $experienceRoutes($router,new \App\Controllers\ExperienceController());

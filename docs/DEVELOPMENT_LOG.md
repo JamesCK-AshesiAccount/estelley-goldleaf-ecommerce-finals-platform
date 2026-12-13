@@ -433,3 +433,8 @@ These support provisional architecture decisions; they do not establish a succes
 ## 13 December — My comment and documentation revision
 
 I requested first-person comments and repository documentation. I used AI to help reword the attribution: I used its explanations and suggested code, then copied, edited or reworked suggestions as needed. I kept AI assistance explicit, preserved the existing commit history and did not turn rewriting into a claim of independent origin. PHP non-comment tokens were checked unchanged; I updated the homepage disclosure assertion to match my already-deployed 55/45 declaration. Historical entries describe the state at their recorded stage.
+
+
+## 13 December — Paystack checkout redirect
+
+I reported checkout stopping before Paystack opened. I used AI to help inspect the browser console, which showed form-action self blocking the external redirect. I kept the existing policy and allowed only https://checkout.paystack.com as the additional form destination. The gateway URL validator still requires that exact HTTPS host. No payment verification or live-key restriction was removed.
