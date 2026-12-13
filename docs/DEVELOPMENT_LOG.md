@@ -1,3 +1,7 @@
+## 13 December — Render service created, build started
+
+With user authorisation, AI transferred existing database credentials, APP_KEY and Paystack test secret into Render private environment settings using a temporary import file (removed after import). No secrets were printed or committed. Imported the existing public Supabase CA as secret file supabase-ca.crt; verify-full remains enabled. Confirmed Free selected, main branch, Dockerfile path ./Dockerfile and /login health check. Removed duplicate environment rows before deployment. Service srv-dcfgrp5g1s2s73ai7cgg created at https://estelley-goldleaf.onrender.com; first build dep-dcfgrpdg1s2s73ai7du0 started from 70412d6. APP_URL matches assigned URL. Build success and hosted functionality not yet verified.
+
 ## 13 December — Repository renamed and hosting sign-in opened
 
 At James’s request, renamed the public repository to JamesCK-AshesiAccount/estelley-goldleaf-ecommerce-finals-platform and updated the local origin URL. Render dashboard opened at its sign-in page; authentication is needed before creating the hosting service. No service deployed or credentials submitted in this step.

@@ -27,10 +27,24 @@ final class Database
             if (preg_match('/[;\r\n\x00]/', $value)) throw new \RuntimeException('Invalid database configuration.');
             $dsn .= $key . '=' . $value . ';';
         }
+        try {
         return new PDO($dsn, Config::get('DB_USER'), Config::get('DB_PASSWORD'), [
             PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
             PDO::ATTR_EMULATE_PREPARES => false,
         ]);
+        } catch (\PDOException $error) {
+            // Log only an allowlisted category, never the message or connection values.
+            $category = 'unclassified';
+            foreach (['could not translate host name'=>'dns', 'name or service not known'=>'dns',
+                'password authentication failed'=>'authentication', 'tenant or user not found'=>'pooler-account',
+                'certificate verify failed'=>'certificate', 'root certificate'=>'certificate-file',
+                'connection timed out'=>'timeout', 'network is unreachable'=>'network',
+                'connection refused'=>'refused', 'permission denied'=>'permissions'] as $text=>$label) {
+                if (stripos($error->getMessage(), $text)!==false) { $category=$label; break; }
+            }
+            error_log('[Estelley] Database connection failed: '.$category);
+            throw $error;
+        }
     }
 }
