@@ -21,7 +21,10 @@ final class Database
         }
         $parts = ['host' => Config::get('DB_HOST'), 'port' => $port,
             'dbname' => Config::get('DB_NAME'), 'sslmode' => $sslMode, 'connect_timeout' => '10'];
-        if (Config::get('DB_SSLROOTCERT') !== '') $parts['sslrootcert'] = Config::get('DB_SSLROOTCERT');
+        if (Config::get('DB_SSLROOTCERT') !== '') {
+            $parts['sslrootcert'] = Config::get('DB_SSLROOTCERT');
+            putenv('PGSSLROOTCERT='.Config::get('DB_SSLROOTCERT'));
+        }
         $dsn = 'pgsql:';
         foreach ($parts as $key => $value) {
             if (preg_match('/[;\r\n\x00]/', $value)) throw new \RuntimeException('Invalid database configuration.');

@@ -33,7 +33,7 @@ final class AdminService
         $filename=null;
         if (!$remove) {
             if (($file['error']??null)!==UPLOAD_ERR_OK || !is_string($file['tmp_name']??null) || !is_uploaded_file($file['tmp_name'])) throw new ValidationException(['image'=>'Choose a photo up to 4 MB and try again.']);
-            $filename=ProductImage::store($file['tmp_name']);
+            $filename=ProductImage::store($file['tmp_name'],$this->db);
         }
         try {
             $query=$this->db->prepare('UPDATE estelley.products SET image_filename=:image,version=version+1 WHERE id=:id AND version=:version');

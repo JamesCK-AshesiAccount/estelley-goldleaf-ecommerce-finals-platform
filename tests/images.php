@@ -25,6 +25,15 @@ try {
     imageCheck(ProductImage::path(str_repeat('a',32).'.jpg')===null,'Missing image rejected');
     $db=new PDO('sqlite::memory:',null,null,[PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);
     $db->exec("ATTACH DATABASE ':memory:' AS estelley");
+    $db->exec('CREATE TABLE estelley.product_images (filename TEXT PRIMARY KEY,content_base64 TEXT NOT NULL)');
+    ProductImage::persist($db,$saved[0]);
+    $original=file_get_contents(ProductImage::path($saved[0]));
+    unlink(ProductImage::path($saved[0]));
+    $restored=ProductImage::path($saved[0],$db);
+    imageCheck($restored!==null&&file_get_contents($restored)===$original,'Durable image restores identical JPEG after local cache loss');
+    $badFilename=str_repeat('b',32).'.jpg';
+    $bad=$db->prepare('INSERT INTO estelley.product_images VALUES (?,?)');$bad->execute([$badFilename,base64_encode('<?php unsafe ?>')]);
+    imageCheck(ProductImage::path($badFilename,$db)===null,'Invalid durable image bytes cannot become a cached executable');
     $db->exec('CREATE TABLE estelley.categories (id INTEGER,active BOOLEAN)');
     $db->exec('CREATE TABLE estelley.products (id INTEGER,category_id INTEGER,active BOOLEAN,image_filename TEXT)');
     $db->exec('INSERT INTO estelley.categories VALUES (1,1)');

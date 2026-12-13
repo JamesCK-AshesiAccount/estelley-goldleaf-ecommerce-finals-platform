@@ -7,7 +7,7 @@ use App\Core\ValidationException;
 final class ProductImage
 {
     public static function directory(): string { return dirname(__DIR__,2).'/storage/product-images'; }
-    public static function store(string $source): string
+    public static function store(string $source, ?\PDO $db=null): string
     {
         $size=is_file($source)?filesize($source):0;
         if (!$size || $size>4*1024*1024) throw new ValidationException(['image'=>'Choose an image no larger than 4 MB.']);
@@ -29,12 +29,39 @@ final class ProductImage
             if (!imagejpeg($clean,$directory.'/'.$filename,85)) throw new \RuntimeException('Image save failed.');
             chmod($directory.'/'.$filename,0600);
         } finally { imagedestroy($image); imagedestroy($clean); }
+        if ($db) {
+            try { self::persist($db,$filename); }
+            catch (\Throwable $error) { unlink($directory.'/'.$filename); throw $error; }
+        }
         return $filename;
     }
-    public static function path(string $filename): ?string
+    public static function path(string $filename, ?\PDO $db=null): ?string
     {
         if (!preg_match('/^[a-f0-9]{32}\.jpg$/D',$filename)) return null;
         $path=self::directory().'/'.$filename;
+        if (!is_file($path) && $db) {
+            try {
+                $query=$db->prepare('SELECT content_base64 FROM estelley.product_images WHERE filename=?');
+                $query->execute([$filename]); $encoded=$query->fetchColumn();
+                if (is_string($encoded) && strlen($encoded)<=8388608) {
+                    $bytes=base64_decode($encoded,true);
+                    if (is_string($bytes) && str_starts_with($bytes,"\xff\xd8\xff")) {
+                        if (!is_dir(self::directory())) mkdir(self::directory(),0700,true);
+                        file_put_contents($path,$bytes,LOCK_EX); chmod($path,0600);
+                    }
+                }
+            } catch (\PDOException $error) { error_log('[Estelley] Durable image unavailable.'); }
+        }
         return is_file($path)?$path:null;
     }
+    public static function persist(\PDO $db,string $filename): void
+    {
+        $path=self::path($filename);
+        if (!$path) throw new \RuntimeException('Photo source is missing.');
+        $bytes=file_get_contents($path);
+        if (!is_string($bytes) || !str_starts_with($bytes,"\xff\xd8\xff")) throw new \RuntimeException('Photo is not a sanitised JPEG.');
+        $query=$db->prepare('INSERT INTO estelley.product_images (filename,content_base64) VALUES (?,?) ON CONFLICT (filename) DO UPDATE SET content_base64=EXCLUDED.content_base64');
+        $query->execute([$filename,base64_encode($bytes)]);
+    }
+
 }

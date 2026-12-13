@@ -4,7 +4,7 @@ CS442 e-commerce final project. Business slogan: The art of caring.
 
 ## Current checkpoint
 
-The PHP foundation, accounts, catalogue, cart, checkout/orders, Paystack test integration, administrator tools, care requests and quotations are implemented. Apply migrations through 008 before using care routes or updated reporting. See docs/CARE.md for service seeding and the availability → acceptance → verified-payment flow, and docs/ADMIN.md for local administrator activation. Actual PostgreSQL/browser/gateway results and remaining checks are tracked in the development log. Browser validation of product photo uploads (docs/IMAGES.md), approved visual design, deployment and submission artefacts remain outstanding. Styling is deferred while completing transactions.
+The PHP foundation, accounts, catalogue, cart, checkout/orders, Paystack test integration, administrator tools, care requests and quotations are implemented. Apply migrations through 009 before using care routes or updated reporting. See docs/CARE.md for service seeding and the availability → acceptance → verified-payment flow, and docs/ADMIN.md for local administrator activation. Actual PostgreSQL/browser/gateway results and remaining checks are tracked in the development log. Browser validation of product photo uploads (docs/IMAGES.md), approved visual design, deployment and submission artefacts remain outstanding. Styling is deferred while completing transactions.
 
 ## Run on James's Mac
 
@@ -47,6 +47,4 @@ Private `.env` and the Supabase CA certificate are configured on James's Mac. Fo
 
 The document root must be `public/`, never the project root. Apache rewrite configuration is supplied but untested. The PHP server router is for local development only. Do not deploy this checkpoint commercially. Production requires supported patched PHP, HTTPS, a persistent session store, PostgreSQL connectivity, secrets configuration, backups and the outstanding commerce/security work.
 
-The proposed deployment is independent PHP-compatible hosting with Supabase PostgreSQL. No host is selected or purchased. Vercel remains an option requiring a community PHP runtime and assessment of session persistence, functions and scheduled processing. Verify host support before committing.
-
-The PDO factory defaults to certificate and hostname verification (`verify-full`). James verified connectivity and account queries from VS Code using the configured CA certificate. The agent execution session cannot resolve the database host. A least-privilege runtime role remains a production requirement; do not expose database credentials in frontend code. No Supabase client API access is needed for these account operations.
+The application is deployed on Render using PHP 8.3/Apache Docker, with Supabase PostgreSQL. See docs/RENDER_SETUP.md for the live URL, deployment verification and outstanding acceptance checks. Sanitised product photos can be persisted in PostgreSQL after migration 009; local files are only a cache on ephemeral hosts.

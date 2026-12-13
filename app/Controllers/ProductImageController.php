@@ -20,7 +20,7 @@ final class ProductImageController
             $user=isset($_SESSION['user_id'])?AccountAccess::current($db):null;
             if (!$user || $user['role']!=='admin') { http_response_code(404); return; }
         }
-        $path=ProductImage::path($product['image_filename']??'');
+        $path=ProductImage::path($product['image_filename']??'',$db);
         if (!$path) { http_response_code(404); return; }
         header('Content-Type: image/jpeg'); header('X-Content-Type-Options: nosniff');
         header('Content-Length: '.filesize($path)); readfile($path);
