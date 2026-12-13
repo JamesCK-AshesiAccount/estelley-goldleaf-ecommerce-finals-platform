@@ -1,0 +1,13 @@
+# AI-assisted build boundary: never send secrets, live records or private media.
+.git
+.agents
+.codex
+.vscode
+.env
+.env.*
+storage
+website-assets
+tests
+library-read-*
+*.log
+*.sql

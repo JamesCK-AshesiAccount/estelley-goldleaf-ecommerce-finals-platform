@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+/storage/*
+!/storage/.gitkeep
+/vendor/
+.DS_Store
+*.log
+
+# Local assistance tooling and original reference collections are not application source.
+.agents/
+.codex/
+website-assets/
+library-read-*/

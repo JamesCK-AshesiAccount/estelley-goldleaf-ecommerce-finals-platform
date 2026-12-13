@@ -1,0 +1,15 @@
+/* AI-assisted operational dashboard: restrained brand colours and readable tables. */
+.admin-header { padding: 1.5rem 5vw; border-bottom: 1px solid #dddcd0; }
+.admin-header nav { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
+.admin-main { max-width: 82rem; margin: 0 auto; padding: 2rem 5vw 5rem; }
+.metrics { display: grid; grid-template-columns: repeat(auto-fit,minmax(13rem,1fr)); gap: 1rem; }
+.metrics div { padding: 1.2rem; border: 1px solid #cbd2c3; border-radius: .5rem; }
+.metrics dt { margin: 0; font-size: .9rem; }.metrics dd { font-size: 1.6rem; }
+.table-wrap { max-width: 100%; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; } th,td { text-align: left; padding: .9rem; border-bottom: 1px solid #dddcd0; vertical-align: top; }
+td form { margin: 0; } td button { margin: 0; }
+.editor { max-width: 42rem; } select,textarea { padding: .85rem; border: 1px solid #82958a; border-radius: .5rem; color: inherit; background: #fffefb; font: inherit; max-width: 100%; box-sizing: border-box; }
+.check-label { display: flex; align-items: center; gap: .6rem; }.check-label input { width: auto; }
+.admin-product-photo { display: block; width: 100%; max-width: 20rem; max-height: 20rem; object-fit: contain; }
+
+.admin-main h1 { font-family:var(--font-ui); font-size:2rem; letter-spacing:-.03em; }.admin-main h2 { font-family:var(--font-ui); }.admin-header { background:#fffdf8; }.admin-main { background:#fffdf9; }.metrics div { background:#f4f5ef; border-radius:5px; }.admin-header nav a { min-height:35px; display:inline-flex; align-items:center; }.admin-main select,.admin-main textarea { font-size:1rem; }

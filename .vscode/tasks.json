@@ -1,0 +1,357 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Estelley: test customer experience",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/experience.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test product images",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/images.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: add demonstration care services",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "scripts/seed_services.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test care and quotations",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/care.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test PostgreSQL care and quotations",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/care.php",
+        "--postgres"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test administrator tools",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/admin.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test PostgreSQL administrator tools",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/admin.php",
+        "--postgres"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: enable administrator for an existing account (local)",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "scripts/promote_admin.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "focus": true
+      }
+    },
+    {
+      "label": "Estelley: clean inspected failed payment test (users 6 and 7)",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "scripts/cleanup_failed_payment_test.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: inspect database status (read only)",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "scripts/database.php",
+        "status"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test payments (fake gateway)",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/payments.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test PostgreSQL payments (fake gateway)",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/payments.php",
+        "--postgres"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: reconcile test payments",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "scripts/reconcile_payments.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test checkout",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/orders.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test PostgreSQL checkout",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/orders.php",
+        "--postgres"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: release expired orders",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "scripts/expire_orders.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test cart",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/cart.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test PostgreSQL cart",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/cart.php",
+        "--postgres"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: add demonstration products",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "scripts/seed_demo.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test catalogue",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/catalogue.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test PostgreSQL catalogue",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/catalogue.php",
+        "--postgres"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test PostgreSQL accounts",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/postgres_accounts.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: check PostgreSQL connection",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "scripts/database.php",
+        "check"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: apply database migrations",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "scripts/database.php",
+        "migrate"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: test accounts",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/accounts.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Estelley: start local PHP server",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "-S",
+        "127.0.0.1:8080",
+        "-t",
+        "public",
+        "public/router.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Estelley: test foundation",
+      "type": "process",
+      "command": "/Applications/XAMPP/xamppfiles/bin/php",
+      "args": [
+        "tests/foundation.php"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always"
+      }
+    }
+  ]
+}

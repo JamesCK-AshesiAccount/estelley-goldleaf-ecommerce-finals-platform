@@ -1,0 +1,6 @@
+{
+  "php.validate.executablePath": "/Applications/XAMPP/xamppfiles/bin/php",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.tabSize": 4
+}

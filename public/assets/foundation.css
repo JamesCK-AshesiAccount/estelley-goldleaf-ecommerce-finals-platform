@@ -1,0 +1,24 @@
+/* AI-assisted temporary checkpoint styling; not a new brand design. */
+:root { color-scheme: light; font-family: var(--font-ui); color: #223e33; background: #f8f6ef; }
+body { margin: 0; }
+main { max-width: 48rem; margin: 8vh auto; padding: clamp(1.5rem, 5vw, 4rem); }
+h1 { font-family: var(--font-editorial); font-size: clamp(2rem, 6vw, 3.5rem); font-weight: 400; margin-bottom: .5rem; }
+h2 { font-size: 1.3rem; margin-top: 3rem; }
+p, dd { line-height: 1.7; }
+.eyebrow { font-size: .75rem; letter-spacing: .13em; text-transform: uppercase; }
+.slogan { font-family: var(--font-editorial); font-style: italic; }
+dt { font-weight: 600; margin-top: 1rem; }
+dd { margin: .25rem 0; }
+a { color: #223e33; text-underline-offset: .25em; }
+.account-shell { max-width: 34rem; margin-top: 3vh; }
+.wordmark { display: inline-block; font-family: var(--font-editorial); font-size: 1.1rem; letter-spacing: .16em; line-height: 1.5; text-decoration: none; }
+form { display: grid; gap: .65rem; margin-block: 2rem; }
+label { font-weight: 600; margin-top: .6rem; }
+input { box-sizing: border-box; width: 100%; min-width: 0; padding: .85rem 1rem; border: 1px solid #82958a; border-radius: .5rem; background: #fffefb; font: inherit; color: inherit; }
+input[aria-invalid="true"] { border-color: #98332e; }
+button { justify-self: start; margin-top: .7rem; padding: .9rem 1.5rem; border: 0; border-radius: 2rem; color: #fffefb; background: #223e33; font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #9a752c; outline-offset: 4px; }
+.field-help { font-size: .85rem; color: #4d6056; margin-block: .2rem .7rem; }
+.form-errors { padding: 1rem; border: 1px solid #98332e; border-radius: .5rem; color: #772721; }
+.form-errors p { margin-top: 0; }
+.notice { background: #e7eddf; padding: 1rem; border-radius: .5rem; }
