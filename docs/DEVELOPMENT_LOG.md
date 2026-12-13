@@ -1,3 +1,7 @@
+## 13 December — Public GitHub repository created
+
+James confirmed JamesCK-AshesiAccount as the intended account and authorised repository creation. AI staged the reviewed application source, checked that .env, private storage and local agent files were excluded, committed the initial version (6e2f51d), and created/pushed the public repository https://github.com/JamesCK-AshesiAccount/estelley-goldleaf on main. Verified repository visibility and matching local/remote commit hashes. Original reference collections and private uploaded product images remain outside Git; public application assets are included. Hosting is not deployed yet.
+
 ## 13 December — GitHub preparation
 
 User requested a repository under “jamesckashesi”. Local GitHub CLI is authenticated as JamesCK-AshesiAccount; requested literal account lookup returned 404, so account confirmation is pending before repository creation. Read-only source scan found no likely credential strings in candidate code/docs/config files (not a guarantee against every possible secret). .gitignore updated to exclude local agent tooling and original reference collections, alongside existing environment/storage exclusions. No repository or public upload is claimed at this stage.
