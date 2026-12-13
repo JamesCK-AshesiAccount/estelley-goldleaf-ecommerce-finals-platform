@@ -30,7 +30,7 @@ $title='Home test'; $featuredProducts=[]; $html=captureExperience(function() use
 experienceCheck(substr_count($html,'class="home-service-tile"')===4&&str_contains($html,'href="/find-care">Find your care'),'Homepage separates service exploration from guided discovery');
 experienceCheck(str_contains($html,'The art of care')&&!str_contains($html,'Healthcare, made personal.')&&!str_contains($html,'gold-eyebrow')&&!str_contains($html,'A considered beginning')&&!str_contains($html,'A clear next step.'),'Homepage removes repeated marketing section formula');
 experienceCheck(substr_count($html,'viewBox="730 103 806 539"')===1,'Hero photograph is not repeated in a second section');
-experienceCheck(substr_count($html,'aria-label="AI contribution declaration"')===1 && str_contains($html,'AI-assisted 70%') && str_contains($html,'Student contribution 30%'),'Homepage includes one top-level declaration with student-reported design estimates');
+experienceCheck(substr_count($html,'aria-label="AI contribution declaration"')===1 && str_contains($html,'AI-assisted 60%') && str_contains($html,'Student contribution 40%'),'Homepage includes one top-level declaration with student-reported design estimates');
 experienceCheck(str_contains($html,'home-project-note')&&!str_contains($html,'Development demonstration · Greater Accra'),'Homepage has one project notice rather than footer repeats');
 experienceCheck(str_contains($html,'class="mobile-navigation"')&&str_contains($html,'class="care-menu"'),'Shared navigation provides accessible native menus');
 $featuredProducts=[

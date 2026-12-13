@@ -12,3 +12,6 @@
 .codex/
 website-assets/
 library-read-*/
+
+# Private submission documents may contain owner details and grading instructions.
+/submission/

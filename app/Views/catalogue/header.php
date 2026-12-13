@@ -14,6 +14,7 @@ use App\Core\Security;
     <link rel="stylesheet" href="/assets/experience.css">
 <link rel="stylesheet" href="/assets/typography.css">
 <?php if ($homepage??false): ?><link rel="stylesheet" href="/assets/tokens.css"><link rel="stylesheet" href="/assets/homepage.css"><?php endif; ?>
+<?php require dirname(__DIR__).'/shared/favicon.php'; ?>
 </head>
 <body class="<?= ($homepage??false)?'homepage':'customer-page' ?>">
 <?php require dirname(__DIR__).'/shared/ai-declaration.php'; ?>

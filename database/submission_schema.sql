@@ -1,11 +1,8 @@
--- AI-assisted submission rebuild, generated from the reviewed migration sources.
--- Target: PostgreSQL, EMPTY database or database without an estelley schema.
--- Not a snapshot of production data. Contains no users, passwords, orders or payments.
--- Run as the schema owner. Do not import into the existing project database.
--- Entire rebuild is atomic: an error rolls back all statements.
+-- AI-assisted submission schema rebuild. PostgreSQL, clean database only.
+-- No customer accounts, credentials, orders or payments included. Not a live-data dump.
 BEGIN;
 
--- Migration: 001_accounts.sql
+-- 001_accounts.sql
 -- AI-assisted account foundation, 10 December 2026. No real customer/demo accounts.
 -- Run once, using the migration CLI. Keep this schema out of Supabase exposed schemas.
 CREATE SCHEMA IF NOT EXISTS estelley;
@@ -33,7 +30,8 @@ CREATE INDEX auth_rate_limits_cleanup ON estelley.auth_rate_limits(window_starte
 REVOKE ALL ON ALL TABLES IN SCHEMA estelley FROM PUBLIC;
 REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
--- Migration: 002_catalogue.sql
+
+-- 002_catalogue.sql
 -- AI-assisted catalogue tables. Product prices are stored in pesewas.
 CREATE TABLE estelley.categories (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -60,7 +58,8 @@ CREATE INDEX products_category_idx ON estelley.products(category_id);
 REVOKE ALL ON ALL TABLES IN SCHEMA estelley FROM PUBLIC;
 REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
--- Migration: 003_orders.sql
+
+-- 003_orders.sql
 -- AI-assisted development checkout. Orders remain unpaid until gateway verification.
 CREATE TABLE estelley.orders (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -101,7 +100,8 @@ CREATE INDEX order_items_product_idx ON estelley.order_items(product_id);
 REVOKE ALL ON ALL TABLES IN SCHEMA estelley FROM PUBLIC;
 REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
--- Migration: 004_payments.sql
+
+-- 004_payments.sql
 -- AI-assisted payment records. Store the receipt fields we need, not card details.
 CREATE TABLE estelley.payments (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -127,7 +127,8 @@ CREATE INDEX payment_events_reference_idx ON estelley.payment_events(payment_ref
 REVOKE ALL ON ALL TABLES IN SCHEMA estelley FROM PUBLIC;
 REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
--- Migration: 005_administration.sql
+
+-- 005_administration.sql
 -- AI-assisted management controls: preserve stock and detect stale product edits.
 ALTER TABLE estelley.products ADD COLUMN version INTEGER NOT NULL DEFAULT 1 CHECK (version > 0);
 ALTER TABLE estelley.orders ADD COLUMN fulfillment_status VARCHAR(20) NOT NULL DEFAULT 'unfulfilled'
@@ -146,7 +147,8 @@ CREATE INDEX inventory_movements_actor_idx ON estelley.inventory_movements(actor
 REVOKE ALL ON ALL TABLES IN SCHEMA estelley FROM PUBLIC;
 REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
--- Migration: 006_care_requests.sql
+
+-- 006_care_requests.sql
 -- AI-assisted service/quotation workflows. Orders keep using the existing payment ledger.
 ALTER TABLE estelley.orders ADD COLUMN kind VARCHAR(20) NOT NULL DEFAULT 'product' CHECK (kind IN ('product','service','quotation'));
 ALTER TABLE estelley.orders ADD COLUMN order_summary VARCHAR(300) NOT NULL DEFAULT 'Product purchase';
@@ -198,7 +200,8 @@ CREATE INDEX care_requests_reviewer_idx ON estelley.care_requests(reviewed_by);
 REVOKE ALL ON ALL TABLES IN SCHEMA estelley FROM PUBLIC;
 REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
--- Migration: 007_care_estimates.sql
+
+-- 007_care_estimates.sql
 -- AI-assisted price snapshots. Estimates are not approved quotations or payment amounts.
 ALTER TABLE estelley.care_requests
     ADD COLUMN requested_visits INTEGER CHECK (requested_visits BETWEEN 1 AND 366),
@@ -210,10 +213,22 @@ ALTER TABLE estelley.care_requests
             AND estimated_total_minor = requested_visits::bigint * estimate_rate_minor)
     );
 
--- Migration: 008_product_images.sql
+
+-- 008_product_images.sql
 -- AI-assisted media reference. Files stay outside public/.
 ALTER TABLE estelley.products ADD COLUMN image_filename VARCHAR(40)
     CHECK (image_filename IS NULL OR image_filename ~ '^[a-f0-9]{32}\.jpg$');
+
+
+-- 009_durable_product_images.sql
+-- AI-assisted durable product-photo storage for hosts with ephemeral local disks.
+-- Only sanitised JPEGs are stored. Existing product ownership/visibility checks still apply.
+CREATE TABLE estelley.product_images (
+    filename VARCHAR(40) PRIMARY KEY CHECK (filename ~ '^[a-f0-9]{32}\.jpg$'),
+    content_base64 TEXT NOT NULL CHECK (octet_length(content_base64) <= 8388608),
+    created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+REVOKE ALL ON estelley.product_images FROM PUBLIC;
 
 CREATE TABLE estelley.schema_migrations (name VARCHAR(160) PRIMARY KEY, applied_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP);
 INSERT INTO estelley.schema_migrations (name) VALUES ('001_accounts.sql');
@@ -224,6 +239,7 @@ INSERT INTO estelley.schema_migrations (name) VALUES ('005_administration.sql');
 INSERT INTO estelley.schema_migrations (name) VALUES ('006_care_requests.sql');
 INSERT INTO estelley.schema_migrations (name) VALUES ('007_care_estimates.sql');
 INSERT INTO estelley.schema_migrations (name) VALUES ('008_product_images.sql');
+INSERT INTO estelley.schema_migrations (name) VALUES ('009_durable_product_images.sql');
 REVOKE ALL ON ALL TABLES IN SCHEMA estelley FROM PUBLIC;
 REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 COMMIT;

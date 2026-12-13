@@ -1,0 +1,22 @@
+# AI-assisted HTTP availability checks; no secrets or repository write permissions.
+name: Website availability
+on:
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
+  workflow_dispatch:
+permissions: {}
+jobs:
+  public-site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check the database-backed public catalogue
+        shell: bash
+        run: |
+          curl --fail --silent --show-error --location \
+            --connect-timeout 15 --max-time 90 \
+            --retry 3 --retry-delay 15 --retry-all-errors \
+            --output /tmp/catalogue.html \
+            https://estelley-goldleaf.onrender.com/shop
+          grep -q 'Care for everyday living.' /tmp/catalogue.html
+          echo 'Public catalogue is responding.'

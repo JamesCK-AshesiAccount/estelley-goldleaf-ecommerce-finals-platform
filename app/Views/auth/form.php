@@ -13,6 +13,7 @@ $register = $mode === 'register';
     <link rel="stylesheet" href="/assets/brand.css">
     <link rel="stylesheet" href="/assets/experience.css">
 <link rel="stylesheet" href="/assets/typography.css">
+<?php require dirname(__DIR__).'/shared/favicon.php'; ?>
 </head>
 <body>
 <?php require dirname(__DIR__).'/shared/ai-declaration.php'; ?>

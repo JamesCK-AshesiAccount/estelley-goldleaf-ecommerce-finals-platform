@@ -1,3 +1,11 @@
+## 13 December — Submission wrap-up after reconnection
+
+User confirmed identity James Cantamantu-Koomson Jnr., 08442026, and overall self-reported contribution 55% AI / 45% student. User ran migration 009 and prepare_submission_data.php --apply: six photos preserved in PostgreSQL; two inspected fixtures hidden. Live browser showed six catalogue products, no inspected test fixtures and loaded visible photos. Render service display name changed to estelleygoldleaf; existing public subdomain did not change.
+
+Prepared private submission report draft and a 13-minute recording guide. Report still requires the genuine owner agreement, its contact details, public video URL and final grading access instructions. Updated clean schema rebuild through 009. A final test run passed all suites except an outdated homepage 70/30 assertion; matched it to the current source's 60/40 and reran 33 experience checks successfully. Nine other suites passed in the same final pass. Added a secret-free GitHub Actions availability workflow (publication/run verification pending).
+
+Attempted to temporarily freeze auto-deploy for recording; automatic approval review rejected the save as an unauthorised operational change. Cancelled the edit, left configuration unchanged and requested explicit user approval. No bypass attempted.
+
 ## 13 December — Live deployment verified
 
 Render successfully deployed revision 3b00052 at https://estelley-goldleaf.onrender.com. Certificate staging resolved the Supabase connection problem without weakening verify-full. Browser checks passed: database-backed shop, filter to one thermometer, product detail, add/remove cart, session continuity, checkout and administrator guest redirects, invalid login response, .env denial and SQL-path denial. Test cart was cleared; no account/order/payment was created in this smoke test.
@@ -414,3 +422,9 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 - https://supabase.com/docs/guides/platform/ssl-enforcement
 
 These support provisional architecture decisions; they do not establish a successful connection or deployment.
+
+
+### Browser tab icon — 13 December 2026
+- AI-assisted extraction of the existing three-leaf logo paths into public/favicon.svg; retained brand gold on green with a slightly heavier stroke for small sizes.
+- Added shared favicon partial to customer, authentication and administrator document heads. No routes or transaction logic changed.
+- Validation: PHP syntax for modified views; SVG XML and original-path comparison. Deployment remains separate while automatic deployments are paused for recording.
