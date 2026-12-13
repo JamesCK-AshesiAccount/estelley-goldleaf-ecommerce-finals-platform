@@ -1,3 +1,7 @@
+## 13 December — Repository renamed and hosting sign-in opened
+
+At James’s request, renamed the public repository to JamesCK-AshesiAccount/estelley-goldleaf-ecommerce-finals-platform and updated the local origin URL. Render dashboard opened at its sign-in page; authentication is needed before creating the hosting service. No service deployed or credentials submitted in this step.
+
 ## 13 December — Public GitHub repository created
 
 James confirmed JamesCK-AshesiAccount as the intended account and authorised repository creation. AI staged the reviewed application source, checked that .env, private storage and local agent files were excluded, committed the initial version (6e2f51d), and created/pushed the public repository https://github.com/JamesCK-AshesiAccount/estelley-goldleaf on main. Verified repository visibility and matching local/remote commit hashes. Original reference collections and private uploaded product images remain outside Git; public application assets are included. Hosting is not deployed yet.
