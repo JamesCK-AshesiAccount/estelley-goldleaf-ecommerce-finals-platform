@@ -4,7 +4,7 @@ namespace App\Models;
 use PDO;
 use App\Services\CatalogueFilters;
 
-// AI-assisted product queries. Only active products in active categories are public.
+// I used AI explanations and suggestions to help with this part: product queries. Only active products in active categories are public.
 final class ProductRepository
 {
     public function __construct(private readonly PDO $db) {}

@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Core;
 
-/** AI-assisted explicit route map; URLs cannot select arbitrary PHP files. */
+/** I used AI explanations and suggestions to help with this part: explicit route map; URLs cannot select arbitrary PHP files. */
 final class Router
 {
     private array $routes = [];

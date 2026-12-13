@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted isolated fixture database. PostgreSQL tests use the actual migrations instead.
+// I used AI explanations and suggestions to help with this part: isolated fixture database. PostgreSQL tests use the actual migrations instead.
 function careTestDatabase(): PDO
 {
     $db=new PDO('sqlite::memory:',null,null,[PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_DEFAULT_FETCH_MODE=>PDO::FETCH_ASSOC]);

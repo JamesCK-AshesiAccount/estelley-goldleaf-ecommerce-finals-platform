@@ -4,7 +4,7 @@ namespace App\Controllers;
 use App\Core\{Database,ValidationException};
 use App\Services\{AccountAccess,CartService,ProductImage};
 
-// AI-assisted image response. Hidden products require an active administrator.
+// I used AI explanations and suggestions to help with this part: image response. Hidden products require an active administrator.
 final class ProductImageController
 {
     public function __construct(private ?\PDO $db=null) {}

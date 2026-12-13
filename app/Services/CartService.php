@@ -4,7 +4,7 @@ namespace App\Services;
 use App\Core\{SessionCart, ValidationException};
 use App\Models\ProductRepository;
 
-// AI-assisted: prices and stock come from the database, not the posted form.
+// I used AI explanations and suggestions to help with this part: prices and stock come from the database, not the posted form.
 final class CartService
 {
     public function __construct(private readonly ProductRepository $products) {}

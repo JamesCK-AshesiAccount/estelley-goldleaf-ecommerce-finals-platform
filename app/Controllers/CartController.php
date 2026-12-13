@@ -5,7 +5,7 @@ use App\Core\{Database, SessionCart, ValidationException};
 use App\Models\ProductRepository;
 use App\Services\CartService;
 
-// AI-assisted cart actions. The router checks CSRF before calling write actions.
+// I used AI explanations and suggestions to help with this part: cart actions. The router checks CSRF before calling write actions.
 final class CartController
 {
     public function __construct(private ?\PDO $db = null) {}

@@ -1,5 +1,5 @@
 <?php
-// AI-assisted order management. Payment status and fulfilment are separate facts.
+// I used AI explanations and suggestions to help with this part: order management. Payment status and fulfilment are separate facts.
 use App\Core\{Security,Money}; require __DIR__.'/header.php';
 ?>
 <h1>Orders &amp; payments.</h1><p>Latest 100 matching orders. Review flags require reconciliation; they are not confirmed sales.</p>

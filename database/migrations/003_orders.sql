@@ -1,4 +1,4 @@
--- AI-assisted development checkout. Orders remain unpaid until gateway verification.
+-- I used AI explanations and suggestions to help with this part: development checkout. Orders remain unpaid until gateway verification.
 CREATE TABLE estelley.orders (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     user_id BIGINT NOT NULL REFERENCES estelley.users(id) ON DELETE RESTRICT,

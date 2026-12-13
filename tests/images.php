@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted media safety checks; all generated images are fictional test fixtures.
+// I used AI explanations and suggestions to help with this part: media safety checks; all generated images are fictional test fixtures.
 ob_start(); require dirname(__DIR__).'/bootstrap.php';
 use App\Services\ProductImage;
 use App\Core\ValidationException;

@@ -1,4 +1,4 @@
-# AI-assisted free preview service; secrets are entered privately in Render.
+# I used AI explanations and suggestions to help with this part: free preview service; secrets are entered privately in Render.
 services:
   - type: web
     name: estelley-goldleaf

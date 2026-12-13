@@ -1,6 +1,6 @@
 # Source AI-comment audit
 
-AI-assisted audit, 13 December 2026. Existing explicit AI-use comments were preserved. Added source-level AI-assisted provenance comments to the following project-owned files; these comments do not assign contribution percentages.
+I used AI to help me review the source comments on 13 December 2026. Existing explicit AI-use comments were preserved. Added source-level comments acknowledging my use of AI to the following project-owned files; these comments do not assign contribution percentages.
 
 - `app/Views/experience/service.php`
 - `app/Views/experience/discovery.php`

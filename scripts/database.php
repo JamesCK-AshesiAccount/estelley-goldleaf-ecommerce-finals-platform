@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-/** AI-assisted explicit CLI checks and versioned migrations. Never prints database secrets. */
+/** I used AI explanations and suggestions to help with this part: explicit CLI checks and versioned migrations. Never prints database secrets. */
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 require dirname(__DIR__) . '/bootstrap.php';
 use App\Core\Database;

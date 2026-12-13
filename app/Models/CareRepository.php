@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Models;
 use PDO;
 
-// AI-assisted care queries. Confirmation is derived from the verified payment ledger.
+// I used AI explanations and suggestions to help with this part: care queries. Confirmation is derived from the verified payment ledger.
 final class CareRepository
 {
     public function __construct(private readonly PDO $db) {}

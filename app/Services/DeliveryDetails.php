@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Services;
 use App\Core\ValidationException;
 
-// AI-assisted validation. Collect delivery information, not medical details.
+// I used AI explanations and suggestions to help with this part: validation. Collect delivery information, not medical details.
 final class DeliveryDetails
 {
     public static function validate(array $input): array

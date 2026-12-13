@@ -1,4 +1,4 @@
-/* AI-assisted source; student edits and contribution evidence are recorded in docs/CONTRIBUTIONS.md. */
+/* I used AI to help me understand and draft this file, then copied, edited or reworked its suggestions as needed. My contribution notes are in docs/CONTRIBUTIONS.md. */
 /* Homepage editing pass. Visual values use the shared tokens, not page-local styles. */
 .homepage .home-hero-edited { min-height:var(--home-hero-height); }
 .homepage .home-hero-edited .hero-copy h1 { font-family:var(--font-editorial); font-weight:var(--home-display-weight); font-size:var(--home-hero-type); line-height:var(--home-heading-leading); letter-spacing:var(--home-heading-tracking); }

@@ -6,7 +6,7 @@ use App\Models\{UserRepository, RateLimiter};
 use App\Services\AuthService;
 use App\Services\AccountAccess;
 
-/** AI-assisted HTTP layer: render forms, call account rules and redirect safely. */
+/** I used AI explanations and suggestions to help with this part: HTTP layer: render forms, call account rules and redirect safely. */
 final class AuthController
 {
     public function __construct(private ?\PDO $db = null) {}

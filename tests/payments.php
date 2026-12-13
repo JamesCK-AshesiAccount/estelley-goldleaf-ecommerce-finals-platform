@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted payment boundary tests. The fake gateway never contacts Paystack.
+// I used AI explanations and suggestions to help with this part: payment boundary tests. The fake gateway never contacts Paystack.
 ob_start();
 require dirname(__DIR__) . '/bootstrap.php';
 use App\Core\{Config, Database, Security, Router, ValidationException};

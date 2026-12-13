@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 ob_start(); // Keep CLI progress output from interfering with HTTP header checks.
-/** AI-assisted checks exercise security boundaries, not business completion. */
+/** I used AI explanations and suggestions to help with this part: checks exercise security boundaries, not business completion. */
 require dirname(__DIR__) . '/bootstrap.php';
 use App\Core\Security;
 use App\Core\Router;

@@ -1,6 +1,6 @@
 # Render preview setup
 
-AI-assisted deployment preparation. Deployed to https://estelley-goldleaf.onrender.com on 13 December 2026. Render built the Docker image successfully. Docker is not installed locally. Public smoke checks passed; signed-in transaction acceptance remains outstanding.
+I used AI explanations and suggested configuration to help prepare this deployment. Deployed to https://estelley-goldleaf.onrender.com on 13 December 2026. Render built the Docker image successfully. Docker is not installed locally. Public smoke checks passed; signed-in transaction acceptance remains outstanding.
 
 1. Publish the reviewed repository to GitHub without .env, storage contents or personal data. If publishing the parent workspace, set Render's root directory to estelley-goldleaf; if publishing the project itself, leave it empty.
 2. Create a Render Web Service from that repository, runtime Docker, Free instance. render.yaml can provision the equivalent service settings. The default container listens on port 80; Render can detect that bound port. Use /login as the HTTP health path (it does not confirm database health).

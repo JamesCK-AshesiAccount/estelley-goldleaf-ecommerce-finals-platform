@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Core;
 
-// AI-assisted: keep money in whole pesewas, then format it for the page.
+// I used AI explanations and suggestions to help with this part: keep money in whole pesewas, then format it for the page.
 final class Money
 {
     public static function format(int $minor): string

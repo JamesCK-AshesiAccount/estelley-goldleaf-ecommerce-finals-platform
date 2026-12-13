@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Services;
 use App\Core\ValidationException;
 
-// AI-assisted image sanitisation. Never use a client filename as a storage path.
+// I used AI explanations and suggestions to help with this part: image sanitisation. Never use a client filename as a storage path.
 final class ProductImage
 {
     public static function directory(): string { return dirname(__DIR__,2).'/storage/product-images'; }

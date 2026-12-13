@@ -1,4 +1,4 @@
-/* AI-assisted shared experience layer: editorial discovery, practical transactions. */
+/* I used AI explanations and suggestions to help with this part: shared experience layer: editorial discovery, practical transactions. */
 :root { --ink:#173b28; --ivory:#f8f4eb; --gold:#c29b52; --charcoal:#252b28; --stone:#e9e7e0; }
 [hidden] { display:none!important; }
 body { line-height:1.5; }.shop-main { min-height:50vh; }.shop-main>h1 { font-size:clamp(2rem,4vw,3.4rem); max-width:55rem; line-height:1.12; }.lead { max-width:43rem; font-size:clamp(1.08rem,1.5vw,1.3rem); color:var(--charcoal); }

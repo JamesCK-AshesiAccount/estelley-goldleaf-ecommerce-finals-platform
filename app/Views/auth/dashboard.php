@@ -1,5 +1,5 @@
 <?php
-// AI-assisted account overview: only current customer's saved records.
+// I used AI explanations and suggestions to help with this part: account overview: only current customer's saved records.
 use App\Core\{Security,Money}; require dirname(__DIR__).'/catalogue/header.php';
 ?>
 <p><a href="/shop">← Back to shop</a></p><p class="eyebrow">My Care · Your account</p><h1>Welcome, <?= Security::escape($user['name']) ?>.</h1><p>Manage your requests, quotations and purchases in one place.</p>

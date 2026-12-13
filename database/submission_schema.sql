@@ -1,9 +1,9 @@
--- AI-assisted submission schema rebuild. PostgreSQL, clean database only.
+-- I used AI explanations and suggestions to help with this part: submission schema rebuild. PostgreSQL, clean database only.
 -- No customer accounts, credentials, orders or payments included. Not a live-data dump.
 BEGIN;
 
 -- 001_accounts.sql
--- AI-assisted account foundation, 10 December 2026. No real customer/demo accounts.
+-- I used AI explanations and suggestions to help with this part: account foundation, 10 December 2026. No real customer/demo accounts.
 -- Run once, using the migration CLI. Keep this schema out of Supabase exposed schemas.
 CREATE SCHEMA IF NOT EXISTS estelley;
 REVOKE ALL ON SCHEMA estelley FROM PUBLIC;
@@ -32,7 +32,7 @@ REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
 
 -- 002_catalogue.sql
--- AI-assisted catalogue tables. Product prices are stored in pesewas.
+-- I used AI explanations and suggestions to help with this part: catalogue tables. Product prices are stored in pesewas.
 CREATE TABLE estelley.categories (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
@@ -60,7 +60,7 @@ REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
 
 -- 003_orders.sql
--- AI-assisted development checkout. Orders remain unpaid until gateway verification.
+-- I used AI explanations and suggestions to help with this part: development checkout. Orders remain unpaid until gateway verification.
 CREATE TABLE estelley.orders (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     user_id BIGINT NOT NULL REFERENCES estelley.users(id) ON DELETE RESTRICT,
@@ -102,7 +102,7 @@ REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
 
 -- 004_payments.sql
--- AI-assisted payment records. Store the receipt fields we need, not card details.
+-- I used AI explanations and suggestions to help with this part: payment records. Store the receipt fields we need, not card details.
 CREATE TABLE estelley.payments (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     order_id BIGINT NOT NULL UNIQUE REFERENCES estelley.orders(id) ON DELETE RESTRICT,
@@ -129,7 +129,7 @@ REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
 
 -- 005_administration.sql
--- AI-assisted management controls: preserve stock and detect stale product edits.
+-- I used AI explanations and suggestions to help with this part: management controls: preserve stock and detect stale product edits.
 ALTER TABLE estelley.products ADD COLUMN version INTEGER NOT NULL DEFAULT 1 CHECK (version > 0);
 ALTER TABLE estelley.orders ADD COLUMN fulfillment_status VARCHAR(20) NOT NULL DEFAULT 'unfulfilled'
     CHECK (fulfillment_status IN ('unfulfilled', 'processing', 'dispatched', 'delivered'));
@@ -149,7 +149,7 @@ REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
 
 -- 006_care_requests.sql
--- AI-assisted service/quotation workflows. Orders keep using the existing payment ledger.
+-- I used AI explanations and suggestions to help with this part: service/quotation workflows. Orders keep using the existing payment ledger.
 ALTER TABLE estelley.orders ADD COLUMN kind VARCHAR(20) NOT NULL DEFAULT 'product' CHECK (kind IN ('product','service','quotation'));
 ALTER TABLE estelley.orders ADD COLUMN order_summary VARCHAR(300) NOT NULL DEFAULT 'Product purchase';
 CREATE TABLE estelley.care_services (
@@ -202,7 +202,7 @@ REVOKE ALL ON ALL SEQUENCES IN SCHEMA estelley FROM PUBLIC;
 
 
 -- 007_care_estimates.sql
--- AI-assisted price snapshots. Estimates are not approved quotations or payment amounts.
+-- I used AI explanations and suggestions to help with this part: price snapshots. Estimates are not approved quotations or payment amounts.
 ALTER TABLE estelley.care_requests
     ADD COLUMN requested_visits INTEGER CHECK (requested_visits BETWEEN 1 AND 366),
     ADD COLUMN estimate_rate_minor BIGINT CHECK (estimate_rate_minor > 0),
@@ -215,13 +215,13 @@ ALTER TABLE estelley.care_requests
 
 
 -- 008_product_images.sql
--- AI-assisted media reference. Files stay outside public/.
+-- I used AI explanations and suggestions to help with this part: media reference. Files stay outside public/.
 ALTER TABLE estelley.products ADD COLUMN image_filename VARCHAR(40)
     CHECK (image_filename IS NULL OR image_filename ~ '^[a-f0-9]{32}\.jpg$');
 
 
 -- 009_durable_product_images.sql
--- AI-assisted durable product-photo storage for hosts with ephemeral local disks.
+-- I used AI explanations and suggestions to help with this part: durable product-photo storage for hosts with ephemeral local disks.
 -- Only sanitised JPEGs are stored. Existing product ownership/visibility checks still apply.
 CREATE TABLE estelley.product_images (
     filename VARCHAR(40) PRIMARY KEY CHECK (filename ~ '^[a-f0-9]{32}\.jpg$'),

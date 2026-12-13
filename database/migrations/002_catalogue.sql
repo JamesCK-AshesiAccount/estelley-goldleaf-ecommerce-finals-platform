@@ -1,4 +1,4 @@
--- AI-assisted catalogue tables. Product prices are stored in pesewas.
+-- I used AI explanations and suggestions to help with this part: catalogue tables. Product prices are stored in pesewas.
 CREATE TABLE estelley.categories (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     name VARCHAR(100) NOT NULL,

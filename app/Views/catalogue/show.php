@@ -1,5 +1,5 @@
 <?php
-// AI-assisted product detail view. Product descriptions are plain text, not trusted HTML.
+// I used AI explanations and suggestions to help with this part: product detail view. Product descriptions are plain text, not trusted HTML.
 use App\Core\{Security, Money};
 require __DIR__ . '/header.php';
 ?>

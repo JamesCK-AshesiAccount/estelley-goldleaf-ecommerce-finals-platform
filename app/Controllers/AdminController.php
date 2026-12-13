@@ -5,7 +5,7 @@ use App\Core\{Database, ValidationException};
 use App\Models\{AdminRepository, OrderRepository};
 use App\Services\{AccountAccess, AdminService, CartService, CatalogueFilters};
 
-// AI-assisted administrator interface. Every endpoint checks the current database role.
+// I used AI explanations and suggestions to help with this part: administrator interface. Every endpoint checks the current database role.
 final class AdminController
 {
     public function __construct(private ?\PDO $db=null) {}

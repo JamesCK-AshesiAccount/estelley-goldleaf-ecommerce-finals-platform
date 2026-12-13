@@ -1,6 +1,6 @@
 # Account module checkpoint
 
-AI implemented registration, login, logout, session expiry, customer/admin checkpoint pages, prepared user queries, shared authentication attempt limits and account migrations. James supplied the requirements and created the Supabase project. No independent code contribution has been observed yet.
+I used AI suggestions to help implement registration, login, logout, session expiry, customer/admin checkpoint pages, prepared user queries, shared authentication attempt limits and account migrations. I supplied the requirements and created the Supabase project. No independent code contribution has been observed yet.
 
 ## Supabase connection
 

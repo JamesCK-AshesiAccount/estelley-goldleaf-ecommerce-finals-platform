@@ -5,7 +5,7 @@ use App\Core\ValidationException;
 use App\Models\PaymentRepository;
 use PDO;
 
-// AI-assisted payment flow: remote verification first, a short database transaction second.
+// I used AI explanations and suggestions to help with this part: payment flow: remote verification first, a short database transaction second.
 final class PaymentService
 {
     private PaymentRepository $payments;

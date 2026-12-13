@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted seed: explicit demonstration services, without inventing operating staff.
+// I used AI explanations and suggestions to help with this part: seed: explicit demonstration services, without inventing operating staff.
 if (PHP_SAPI!=='cli') { http_response_code(404); exit; }
 require dirname(__DIR__).'/bootstrap.php';
 if (!in_array(App\Core\Config::get('APP_ENV'),['local','testing'],true)) { fwrite(STDERR,"Development seed only.\n"); exit(1); }

@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Core;
 
-// AI-assisted: the session cart holds IDs and quantities, never trusted prices.
+// I used AI explanations and suggestions to help with this part: the session cart holds IDs and quantities, never trusted prices.
 final class SessionCart
 {
     public const MAX_QUANTITY = 99;

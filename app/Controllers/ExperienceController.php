@@ -5,7 +5,7 @@ use App\Core\{Database,Security};
 use App\Models\CareRepository;
 use App\Services\CareGuide;
 
-// AI-assisted read-only discovery/content pages. No health assessment or clinical recommendations.
+// I used AI explanations and suggestions to help with this part: read-only discovery/content pages. No health assessment or clinical recommendations.
 final class ExperienceController
 {
     public function __construct(private ?\PDO $db=null) {}

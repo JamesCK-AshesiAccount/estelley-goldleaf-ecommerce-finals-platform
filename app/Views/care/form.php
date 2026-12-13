@@ -1,5 +1,5 @@
 <?php
-// AI-assisted request form. Use fictional contact details; do not collect medical records.
+// I used AI explanations and suggestions to help with this part: request form. Use fictional contact details; do not collect medical records.
 use App\Core\{Security,Money}; use App\Services\CareService; require dirname(__DIR__).'/catalogue/header.php';
 ?>
 <p><a href="/care">← Back to care services</a></p><h1><?= Security::escape($heading) ?></h1>

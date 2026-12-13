@@ -1,5 +1,5 @@
 <?php
-// AI-assisted request detail. Only the owner or an administrator reaches this view.
+// I used AI explanations and suggestions to help with this part: request detail. Only the owner or an administrator reaches this view.
 use App\Core\{Security,Money}; use App\Services\CareService;
 require dirname(__DIR__).($admin?'/admin/header.php':'/catalogue/header.php');
 [$progressHeading,$progressBody]=\App\Services\CareProgress::message($request);

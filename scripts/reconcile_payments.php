@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted worker: recheck pending attempts and signed, queued success events.
+// I used AI explanations and suggestions to help with this part: worker: recheck pending attempts and signed, queued success events.
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 require dirname(__DIR__) . '/bootstrap.php';
 try {

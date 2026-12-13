@@ -1,4 +1,4 @@
--- AI-assisted demonstration services/prices. No real staff, visits or clinical claims.
+-- I used AI explanations and suggestions to help with this part: demonstration services/prices. No real staff, visits or clinical claims.
 INSERT INTO estelley.care_services (slug,name,description) VALUES
 ('elderly-care','Elderly care','Personal support at home. Care arrangements and professional suitability require review before confirmation.'),
 ('home-nursing','Routine home nursing visits','A request for a home nursing visit, subject to professional review and availability.'),

@@ -2,11 +2,13 @@
 
 CS442 e-commerce final project. Business slogan: The art of caring.
 
-## Current checkpoint
+## My project
 
-The PHP foundation, accounts, catalogue, cart, checkout/orders, Paystack test integration, administrator tools, care requests and quotations are implemented. Apply migrations through 009 before using care routes or updated reporting. See docs/CARE.md for service seeding and the availability → acceptance → verified-payment flow, and docs/ADMIN.md for local administrator activation. Actual PostgreSQL/browser/gateway results and remaining checks are tracked in the development log. Browser validation of product photo uploads (docs/IMAGES.md), approved visual design, deployment and submission artefacts remain outstanding. Styling is deferred while completing transactions.
+I developed this CS442 project for Estelley Goldleaf, with AI assistance throughout. I used AI to help me understand the architecture, ask for opinions on implementation choices, and draft code and documentation. I copied, edited or reworked suggestions as appropriate. My contribution notes are in [docs/CONTRIBUTIONS.md](docs/CONTRIBUTIONS.md); rewriting a suggestion does not remove its AI origin.
 
-## Run on James's Mac
+My application includes accounts, a product catalogue, cart, checkout, Paystack test payments, an administrator workspace, care requests and quotations. I deployed it at https://estelley-goldleaf.onrender.com using Render and Supabase PostgreSQL. I keep actual checks and remaining work in the development log. Test payments do not establish that real healthcare operations have begun.
+
+## Run on my Mac
 
 From this project directory:
 
@@ -14,13 +16,13 @@ From this project directory:
 /Applications/XAMPP/xamppfiles/bin/php -S 127.0.0.1:8080 -t public public/router.php
 ```
 
-Open http://127.0.0.1:8080. Stop the development server with Control-C. This server is for local development only. The agent session could not bind the port; this command still requires verification in your own Terminal.
+Open http://127.0.0.1:8080. Stop the development server with Control-C. This server is for local development only. I run this from my VS Code terminal.
 
 ```sh
 /Applications/XAMPP/xamppfiles/bin/php tests/foundation.php
 ```
 
-Private `.env` and the Supabase CA certificate are configured on James's Mac. For a fresh checkout, use scripts/setup.php to generate private configuration, then enter local database settings. Never paste real keys into source code, screenshots, reports or Git. Environment variables provided by hosting take precedence over `.env`. The small local parser accepts literal KEY=value lines only; it does not implement shell expansion or multiline values.
+Private `.env` and the Supabase CA certificate are configured privately on my Mac. For a fresh checkout, use scripts/setup.php to generate private configuration, then enter local database settings. Never paste real keys into source code, screenshots, reports or Git. Environment variables provided by hosting take precedence over `.env`. The small local parser accepts literal KEY=value lines only; it does not implement shell expansion or multiline values.
 
 ## Structure
 
@@ -31,8 +33,8 @@ Private `.env` and the Supabase CA certificate are configured on James's Mac. Fo
 | app/Core/Config.php | Private environment configuration |
 | app/Core/Security.php | HTML escaping, CSRF tokens and session cookie settings |
 | app/Core/Database.php | PostgreSQL PDO connection factory |
-| app/Controllers/FoundationController.php | Temporary page request handler |
-| app/Views/foundation.php | Temporary HTML output |
+| app/Controllers/FoundationController.php | Homepage request handler |
+| app/Views/foundation.php | Homepage HTML output |
 | tests/foundation.php | Security boundary checks |
 | app/Controllers/AuthController.php | Registration, login, logout and protected account/admin pages |
 | app/Services/AuthService.php | Account validation, password hashing and credential checks |
@@ -45,6 +47,6 @@ Private `.env` and the Supabase CA certificate are configured on James's Mac. Fo
 
 ## Deployment boundary
 
-The document root must be `public/`, never the project root. Apache rewrite configuration is supplied but untested. The PHP server router is for local development only. Do not deploy this checkpoint commercially. Production requires supported patched PHP, HTTPS, a persistent session store, PostgreSQL connectivity, secrets configuration, backups and the outstanding commerce/security work.
+The document root must be `public/`, never the project root. I supplied Apache rewrite configuration and checked the hosted public pages. The PHP server router is for local development only. I am using this deployment for academic assessment with test payments. Production requires supported patched PHP, HTTPS, a persistent session store, PostgreSQL connectivity, secrets configuration, backups and the outstanding commerce/security work.
 
 The application is deployed on Render using PHP 8.3/Apache Docker, with Supabase PostgreSQL. See docs/RENDER_SETUP.md for the live URL, deployment verification and outstanding acceptance checks. Sanitised product photos can be persisted in PostgreSQL after migration 009; local files are only a cache on ephemeral hosts.

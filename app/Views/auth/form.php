@@ -1,5 +1,5 @@
 <?php
-/** AI-assisted accessible account form; all returned input is escaped. */
+/** I used AI explanations and suggestions to help with this part: accessible account form; all returned input is escaped. */
 use App\Core\Security;
 $register = $mode === 'register';
 ?>

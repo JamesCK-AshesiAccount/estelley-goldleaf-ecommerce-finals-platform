@@ -4,7 +4,7 @@ namespace App\Services;
 use App\Core\{Money, ValidationException};
 use PDO;
 
-// AI-assisted management rules. Regular product edits never replace available stock.
+// I used AI explanations and suggestions to help with this part: management rules. Regular product edits never replace available stock.
 final class AdminService
 {
     public function __construct(private readonly PDO $db) {}

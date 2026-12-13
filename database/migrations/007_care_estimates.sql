@@ -1,4 +1,4 @@
--- AI-assisted price snapshots. Estimates are not approved quotations or payment amounts.
+-- I used AI explanations and suggestions to help with this part: price snapshots. Estimates are not approved quotations or payment amounts.
 ALTER TABLE estelley.care_requests
     ADD COLUMN requested_visits INTEGER CHECK (requested_visits BETWEEN 1 AND 366),
     ADD COLUMN estimate_rate_minor BIGINT CHECK (estimate_rate_minor > 0),

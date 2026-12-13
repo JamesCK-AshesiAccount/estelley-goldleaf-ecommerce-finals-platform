@@ -5,7 +5,7 @@ use App\Core\{Database,ValidationException};
 use App\Models\CareRepository;
 use App\Services\{AccountAccess,CareService,CartService};
 
-// AI-assisted customer/admin care interfaces. Read ownership and write roles are enforced here.
+// I used AI explanations and suggestions to help with this part: customer/admin care interfaces. Read ownership and write roles are enforced here.
 final class CareController
 {
     public function __construct(private ?\PDO $db=null) {}

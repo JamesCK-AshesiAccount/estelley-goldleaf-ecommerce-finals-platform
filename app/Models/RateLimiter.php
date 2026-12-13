@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Models;
 use PDO;
 
-/** AI-assisted fixed-window limiter. The database upsert makes counting atomic. */
+/** I used AI explanations and suggestions to help with this part: fixed-window limiter. The database upsert makes counting atomic. */
 final class RateLimiter
 {
     public function __construct(private readonly PDO $db, private readonly string $key)

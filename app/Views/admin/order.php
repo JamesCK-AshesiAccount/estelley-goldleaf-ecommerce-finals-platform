@@ -1,5 +1,5 @@
 <?php
-// AI-assisted administrator order detail. Do not manually convert a review payment to paid.
+// I used AI explanations and suggestions to help with this part: administrator order detail. Do not manually convert a review payment to paid.
 use App\Core\{Security,Money}; require __DIR__.'/header.php';
 $next=['unfulfilled'=>'processing','processing'=>'dispatched','dispatched'=>'delivered'][$order['fulfillment_status']]??null;
 ?>

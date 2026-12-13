@@ -1,6 +1,6 @@
 # Assessment review and demonstration guide
 
-13 December 2026. AI-assisted review of the handwritten assessment notes against current code. These notes supplement, rather than replace, the official CS442 submission instructions.
+13 December 2026. I used AI to help me understand and review the handwritten assessment notes against current code. These notes supplement, rather than replace, the official CS442 submission instructions.
 
 ## Findings
 
@@ -33,7 +33,7 @@ Use fictional test records, distinct customer/admin browser sessions and only Pa
 | 13–14 | Access control example and code | Customer B cannot open Customer A’s reference. Show ownership condition, not just a hidden button. |
 | 14–15 | Architecture and limitations | Browser → router → controller → service → repository → PostgreSQL. Identify test mode and outstanding email activation/hosting verification honestly. |
 
-## Student exercise before recording
+## My exercise before recording
 
 1. Explain why changing an order reference in the address bar does not grant access. Find the ownership condition in OrderRepository.php.
 2. Explain why removing the HTML password requirements would not bypass AuthService::registrationErrors().

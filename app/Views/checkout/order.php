@@ -1,5 +1,5 @@
 <?php
-// AI-assisted order page: use saved item prices, not today's catalogue price.
+// I used AI explanations and suggestions to help with this part: order page: use saved item prices, not today's catalogue price.
 use App\Core\{Security, Money};
 require dirname(__DIR__) . '/catalogue/header.php';
 ?>

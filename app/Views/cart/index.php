@@ -1,5 +1,5 @@
 <?php
-// AI-assisted cart view. Totals have already been calculated from database prices.
+// I used AI explanations and suggestions to help with this part: cart view. Totals have already been calculated from database prices.
 use App\Core\{Security, Money};
 require dirname(__DIR__) . '/catalogue/header.php';
 ?>

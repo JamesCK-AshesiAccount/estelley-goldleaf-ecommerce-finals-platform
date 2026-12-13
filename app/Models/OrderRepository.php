@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Models;
 use PDO;
 
-// AI-assisted order queries. Ownership belongs in the query, not just a hidden button.
+// I used AI explanations and suggestions to help with this part: order queries. Ownership belongs in the query, not just a hidden button.
 final class OrderRepository
 {
     public function __construct(private readonly PDO $db) {}

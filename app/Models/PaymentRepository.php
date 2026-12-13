@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Models;
 use PDO;
 
-// AI-assisted prepared payment lookups and minimal durable webhook receipts.
+// I used AI explanations and suggestions to help with this part: prepared payment lookups and minimal durable webhook receipts.
 final class PaymentRepository
 {
     public function __construct(private readonly PDO $db) {}

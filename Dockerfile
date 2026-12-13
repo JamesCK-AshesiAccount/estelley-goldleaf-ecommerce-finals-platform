@@ -1,4 +1,4 @@
-# AI-assisted PHP/Apache packaging for the existing MVC application.
+# I used AI explanations and suggestions to help with this part: PHP/Apache packaging for the existing MVC application.
 FROM php:8.3-apache-bookworm
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libpq-dev libonig-dev libpng-dev libjpeg62-turbo-dev libfreetype6-dev \

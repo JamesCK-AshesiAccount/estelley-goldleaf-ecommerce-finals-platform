@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Models;
 use PDO;
 
-// AI-assisted read models for the administrator's view of the business.
+// I used AI explanations and suggestions to help with this part: read models for the administrator's view of the business.
 final class AdminRepository
 {
     public function __construct(private readonly PDO $db) {}

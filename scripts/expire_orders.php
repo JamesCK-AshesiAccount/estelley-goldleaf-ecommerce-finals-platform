@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted cleanup task. Run every minute on the eventual host.
+// I used AI explanations and suggestions to help with this part: cleanup task. Run every minute on the eventual host.
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 require dirname(__DIR__) . '/bootstrap.php';
 try {

@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Models;
 use PDO;
 
-/** AI-assisted account queries. Never accept role/status from registration input. */
+/** I used AI explanations and suggestions to help with this part: account queries. Never accept role/status from registration input. */
 final class UserRepository
 {
     public function __construct(private readonly PDO $db) {}

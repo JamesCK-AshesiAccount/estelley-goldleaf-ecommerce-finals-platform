@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Services;
 
-// AI-assisted public service explanations. These describe proposed scope, not clinical guarantees.
+// I used AI explanations and suggestions to help with this part: public service explanations. These describe proposed scope, not clinical guarantees.
 final class CareGuide
 {
     public const SERVICES = [

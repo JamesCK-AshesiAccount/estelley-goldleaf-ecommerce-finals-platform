@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted integration tests: administrator access, catalogue edits and verified sales.
+// I used AI explanations and suggestions to help with this part: integration tests: administrator access, catalogue edits and verified sales.
 ob_start(); require dirname(__DIR__).'/bootstrap.php';
 use App\Core\{Config,Database,Security,Router,ValidationException};
 use App\Models\{UserRepository,AdminRepository,ProductRepository};

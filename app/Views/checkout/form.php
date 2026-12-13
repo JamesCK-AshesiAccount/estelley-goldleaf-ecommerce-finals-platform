@@ -1,5 +1,5 @@
 <?php
-// AI-assisted delivery form. Names and addresses are always displayed as text.
+// I used AI explanations and suggestions to help with this part: delivery form. Names and addresses are always displayed as text.
 use App\Core\{Security, Money};
 use App\Services\CheckoutService;
 require dirname(__DIR__) . '/catalogue/header.php';

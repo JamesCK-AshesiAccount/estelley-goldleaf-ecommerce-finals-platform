@@ -1,5 +1,5 @@
 <?php
-// AI-assisted admin navigation, separate from customer browsing.
+// I used AI explanations and suggestions to help with this part: admin navigation, separate from customer browsing.
 use App\Core\Security;
 ?>
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

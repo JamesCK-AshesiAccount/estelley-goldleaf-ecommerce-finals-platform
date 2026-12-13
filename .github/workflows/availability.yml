@@ -1,4 +1,4 @@
-# AI-assisted HTTP availability checks; no secrets or repository write permissions.
+# I used AI explanations and suggestions to help with this part: HTTP availability checks; no secrets or repository write permissions.
 name: Website availability
 on:
   schedule:

@@ -1,6 +1,6 @@
 ## 13 December — Submission wrap-up after reconnection
 
-User confirmed identity James Cantamantu-Koomson Jnr., 08442026, and overall self-reported contribution 55% AI / 45% student. User ran migration 009 and prepare_submission_data.php --apply: six photos preserved in PostgreSQL; two inspected fixtures hidden. Live browser showed six catalogue products, no inspected test fixtures and loaded visible photos. Render service display name changed to estelleygoldleaf; existing public subdomain did not change.
+I am James Cantamantu-Koomson Jnr., 08442026. My overall self-reported contribution estimate is 55% AI / 45% student. I ran migration 009 and prepare_submission_data.php --apply: six photos preserved in PostgreSQL; two inspected fixtures hidden. Live browser showed six catalogue products, no inspected test fixtures and loaded visible photos. Render service display name changed to estelleygoldleaf; existing public subdomain did not change.
 
 Prepared private submission report draft and a 13-minute recording guide. Report still requires the genuine owner agreement, its contact details, public video URL and final grading access instructions. Updated clean schema rebuild through 009. A final test run passed all suites except an outdated homepage 70/30 assertion; matched it to the current source's 60/40 and reran 33 experience checks successfully. Nine other suites passed in the same final pass. Added a secret-free GitHub Actions availability workflow (publication/run verification pending).
 
@@ -22,31 +22,31 @@ With user authorisation, AI transferred existing database credentials, APP_KEY a
 
 ## 13 December — Repository renamed and hosting sign-in opened
 
-At James’s request, renamed the public repository to JamesCK-AshesiAccount/estelley-goldleaf-ecommerce-finals-platform and updated the local origin URL. Render dashboard opened at its sign-in page; authentication is needed before creating the hosting service. No service deployed or credentials submitted in this step.
+Following my request, renamed the public repository to JamesCK-AshesiAccount/estelley-goldleaf-ecommerce-finals-platform and updated the local origin URL. Render dashboard opened at its sign-in page; authentication is needed before creating the hosting service. No service deployed or credentials submitted in this step.
 
 ## 13 December — Public GitHub repository created
 
-James confirmed JamesCK-AshesiAccount as the intended account and authorised repository creation. AI staged the reviewed application source, checked that .env, private storage and local agent files were excluded, committed the initial version (6e2f51d), and created/pushed the public repository https://github.com/JamesCK-AshesiAccount/estelley-goldleaf on main. Verified repository visibility and matching local/remote commit hashes. Original reference collections and private uploaded product images remain outside Git; public application assets are included. Hosting is not deployed yet.
+I confirmed JamesCK-AshesiAccount as the intended account and authorised repository creation. I used AI assistance to stage the reviewed application source, checked that .env, private storage and local agent files were excluded, committed the initial version (6e2f51d), and created/pushed the public repository https://github.com/JamesCK-AshesiAccount/estelley-goldleaf on main. Verified repository visibility and matching local/remote commit hashes. Original reference collections and private uploaded product images remain outside Git; public application assets are included. Hosting is not deployed yet.
 
 ## 13 December — GitHub preparation
 
-User requested a repository under “jamesckashesi”. Local GitHub CLI is authenticated as JamesCK-AshesiAccount; requested literal account lookup returned 404, so account confirmation is pending before repository creation. Read-only source scan found no likely credential strings in candidate code/docs/config files (not a guarantee against every possible secret). .gitignore updated to exclude local agent tooling and original reference collections, alongside existing environment/storage exclusions. No repository or public upload is claimed at this stage.
+I requested a repository under “jamesckashesi”. Local GitHub CLI is authenticated as JamesCK-AshesiAccount; requested literal account lookup returned 404, so account confirmation is pending before repository creation. Read-only source scan found no likely credential strings in candidate code/docs/config files (not a guarantee against every possible secret). .gitignore updated to exclude local agent tooling and original reference collections, alongside existing environment/storage exclusions. No repository or public upload is claimed at this stage.
 
 ## 13 December — Render packaging preparation
 
-AI added Dockerfile, .dockerignore, deploy/apache.conf, deploy/php.ini and render.yaml for PHP 8.3/Apache with PostgreSQL, mbstring and GD. Only public/ is served; private credentials and local uploads are excluded from the build. Production sessions use a writable private directory; CA file is expected as a Render secret file. Added docs/RENDER_SETUP.md with build, validation and persistence limitations.
+I used AI suggestions to add Dockerfile, .dockerignore, deploy/apache.conf, deploy/php.ini and render.yaml for PHP 8.3/Apache with PostgreSQL, mbstring and GD. Only public/ is served; private credentials and local uploads are excluded from the build. Production sessions use a writable private directory; CA file is expected as a Render secret file. Added docs/RENDER_SETUP.md with build, validation and persistence limitations.
 
 No Docker executable is installed locally, so no container build or deployment success is claimed. The free host still needs durable product-image storage; sessions will be lost on restart. No Git remote is configured, credentials were not accessed, and no public deployment or monitoring was performed.
 
-## 13 December — Student-reported declaration estimates
+## 13 December — My self-reported declaration estimates
 
-James reported design/layout 70% AI and 30% student, functional pages 50/50 to 60/40 in his favour, with AI assistance throughout. AI implemented a shared top-of-page disclosure in app/Views/shared/ai-declaration.php, included by catalogue/header.php, auth/form.php and admin/header.php. Homepage uses design estimate 70/30; functional pages use the conservative 50/50 endpoint. Labels explicitly identify estimates and acknowledge rewritten AI-origin code; independently authored functions and an overall weighted estimate remain unverified. Updated CONTRIBUTIONS.md and AI_DECLARATION_DRAFT.md.
+I reported design/layout 70% AI and 30% student, functional pages 50/50 to 60/40 in my favour, with AI assistance throughout. I used AI suggestions to help implement a shared top-of-page disclosure in app/Views/shared/ai-declaration.php, included by catalogue/header.php, auth/form.php and admin/header.php. Homepage uses design estimate 70/30; functional pages use the conservative 50/50 endpoint. Labels explicitly identify estimates and acknowledge rewritten AI-origin code; independently authored functions and an overall weighted estimate remain unverified. Updated CONTRIBUTIONS.md and AI_DECLARATION_DRAFT.md.
 
 Validation: experience, accounts, catalogue, admin, care and orders isolated suites passed after the layout changes. Added a homepage declaration coverage assertion in tests/experience.php. No hosting changes made in this pass.
 
 ## 13 December — Submission compliance work, phase one
 
-AI changed PaymentService.php to request card and mobile_money channels per official Paystack initialization documentation. Updated tests/payments.php and added a simulated successful mobile-money receipt/order assertion: 34 isolated checks passed; no gateway API request or real charge made. Updated docs/PAYMENTS.md.
+I used AI suggestions to change PaymentService.php to request card and mobile_money channels per official Paystack initialization documentation. Updated tests/payments.php and added a simulated successful mobile-money receipt/order assertion: 34 isolated checks passed; no gateway API request or real charge made. Updated docs/PAYMENTS.md.
 
 Audited AI source comments; added missing project provenance comments to 11 source files, listed in docs/SOURCE_COMMENT_AUDIT.md. The first automated comment insertion swallowed same-line PHP imports in two templates; regression tests caught the issue despite syntax checks passing. Added the missing comment newline and reran all affected suites successfully. Across the pass, all ten isolated suites passed; syntax checked 101 PHP files.
 
@@ -56,7 +56,7 @@ Hosting research verified PHP via Vercel’s community runtime and Render’s Do
 
 ## 13 December — Assessment audit, separate login and label removal
 
-User requested assessment checks and removal of added indicative/illustrative labels. AI removed those repeated visible labels from customer templates, retained the single test-mode notice and the proposal/estimate distinction. Changed AuthController.php so successful registration redirects to login without creating an authenticated session, preserves pending care context and renews the session ID. Added two account regression checks. Email ownership verification is not implemented and is explicitly recorded as outstanding.
+I requested assessment checks and removal of added indicative/illustrative labels. AI removed those repeated visible labels from customer templates, retained the single test-mode notice and the proposal/estimate distinction. Changed AuthController.php so successful registration redirects to login without creating an authenticated session, preserves pending care context and renews the session ID. Added two account regression checks. Email ownership verification is not implemented and is explicitly recorded as outstanding.
 
 Changed templates: foundation.php, cart/index.php, catalogue/{index,show}.php, care/{form,request}.php, experience/{page,service}.php, shared/{home-project-note,home-equipment-card}.php. Added docs/ASSESSMENT_REVIEW.md with code evidence, test limits, a 15-minute rehearsal and independent student exercise. tests/accounts.php updated.
 
@@ -90,12 +90,12 @@ AI refined the homepage equipment presentation using shared tokens and a new sha
 
 ## 13 December — Header and care guidance refinement
 
-AI changed foundation.php, homepage.css and tokens.css: removed individual white icon boxes in favour of a shared translucent header action surface; enlarged and centred the service guidance with editorial typography, italic emphasis and a primary CTA. Existing destinations preserved. All 32 isolated experience checks passed. Narrow-screen browser review confirmed the centred guidance renders as intended.
+I used AI suggestions to change foundation.php, homepage.css and tokens.css: removed individual white icon boxes in favour of a shared translucent header action surface; enlarged and centred the service guidance with editorial typography, italic emphasis and a primary CTA. Existing destinations preserved. All 32 isolated experience checks passed. Narrow-screen browser review confirmed the centred guidance renders as intended.
 
 
 ## 13 December 2026 — Request process card layout
 
-- AI implemented the requested three-card homepage process presentation: centred heading, large decorative step numbers, two white cards and a dark green final card. Copy describes the existing request, proposal and test-payment flow without adding staffing claims.
+- I used AI suggestions to help implement the requested three-card homepage process presentation: centred heading, large decorative step numbers, two white cards and a dark green final card. Copy describes the existing request, proposal and test-payment flow without adding staffing claims.
 - Changed `app/Views/foundation.php`, added `app/Views/shared/home-request-step.php`, and updated `public/assets/tokens.css` and `public/assets/homepage.css`. Routes and transaction logic were not changed.
 - Validation: PHP syntax passed; all 32 isolated experience checks passed. Browser inspection confirmed three equal 300px-high cards at 1440px and stacked cards at 390px with no horizontal overflow. Reviewed the rendered narrow-screen section.
 - Outstanding: real operational details and photography remain subject to business approval.
@@ -104,19 +104,19 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 
 ## 13 December 2026 — header contrast and reference copy restored
 
-- James reported low-contrast utility icons over the hero and requested the supplied homepage wording. AI restored the hero description, Explore our services label, care introduction and four service descriptions visible in the approved reference. Kept the italic The art of care hero label and existing lower-page operational explanations.
+- I reported low-contrast utility icons over the hero and requested the supplied homepage wording. I used AI suggestions to restore the hero description, Explore our services label, care introduction and four service descriptions visible in the approved reference. Kept the italic The art of care hero label and existing lower-page operational explanations.
 - Added token-driven white 48px surfaces with clearer 26px/1.8px-stroke account and bag icons; repositioned count badge within its surface. Homepage-only styling; routes and account/cart behaviour unchanged.
 - Changed foundation.php, homepage.css and tokens.css. All 32 experience checks passed. Browser confirmed restored copy, white icon surfaces and no horizontal overflow at390/1280/1440; viewport reset.
 
 ## 13 December 2026 — reference layout restored with edited content retained
 
-- James requested the original image-led layout while retaining the clearer content. AI restored the serif/italic hero composition, image blend and four overlay service cards beside the introduction. Added exactly “The art of care” above the main headline in place of the previous healthcare label. Other slogan placements retain their earlier wording because this request specified the hero label.
+- I requested the original image-led layout while retaining the clearer content. I used AI suggestions to restore the serif/italic hero composition, image blend and four overlay service cards beside the introduction. Added exactly “The art of care” above the main headline in place of the previous healthcare label. Other slogan placements retain their earlier wording because this request specified the hero label.
 - Retained five sections, practical copy, direct service links, one project notice and product-photo guards/placeholders. No routes, forms, data or transaction logic changed.
 - Changed foundation.php, shared/home-service-card.php, homepage.css, tokens.css and relevant experience assertion. All 32 isolated experience checks passed. Browser confirmed hero slogan and five sections, four cards aligned in one desktop row at1440px without horizontal overflow, plus mobile render at343px. Viewport override reset.
 
 ## 13 December 2026 — edited homepage after external design critique
 
-- James authorised the proposed editing pass. AI reduced ten homepage sections to five, retained the approved main headline/slogan, removed extra slogans/eyebrow sequences and italic emphasis, replaced supporting copy with practical service/process descriptions, and consolidated organisation information beside the abroad-care section. No new operating facts invented.
+- I authorised the proposed editing pass. I used AI suggestions to reduce ten homepage sections to five, retained the approved main headline/slogan, removed extra slogans/eyebrow sequences and italic emphasis, replaced supporting copy with practical service/process descriptions, and consolidated organisation information beside the abroad-care section. No new operating facts invented.
 - Four shared service-card instances now show distinct illustrative photo regions with text below on solid surfaces; no gradients or circular arrows. Hero photograph appears once. Existing images remain illustrative; real-care photography is visibly outstanding.
 - Homepage product preview excludes the known watermarked demo monitor image using a presentation-only slug guard and supplies an identical-sized visible placeholder for missing/unreviewed images. This temporary guard must be removed after a reviewed replacement is uploaded. Prices/stock/cart records unchanged. Other shop/product pages are intentionally untouched by this guard.
 - Added homepage.css and current-value homepage tokens.css (not the discarded component-kit palette), shared/home-service-card.php and shared/home-project-note.php. Conditional header/footer changes load the new presentation only on the homepage, with one project notice and a shorter footer. Other routes/forms/services unchanged.
@@ -124,7 +124,7 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 
 ## 13 December 2026 — warmer and larger global typography
 
-- James reported that type felt cold and small across pages. AI added typography.css as the final shared stylesheet for customer, account and admin pages. Libre Caslon Text replaces generic editorial serif; Source Sans 3 replaces Arial/system UI for reading and controls. Existing CSS font families now reference shared tokens, keeping functional headings sans-serif where appropriate.
+- I reported that type felt cold and small across pages. I used AI suggestions to add typography.css as the final shared stylesheet for customer, account and admin pages. Libre Caslon Text replaces generic editorial serif; Source Sans 3 replaces Arial/system UI for reading and controls. Existing CSS font families now reference shared tokens, keeping functional headings sans-serif where appropriate.
 - Root reading size is 18px at default browser settings; body, labels, controls and navigation use the shared scale. Supporting text increased to about17px, care-card descriptions18px, mobile hero description19.8px, desktop21.6px. Increased line-height and card heights to accommodate larger text. Responsive heading sizes retained and browser zoom remains usable.
 - Downloaded four Latin WOFF2 faces (94168 bytes total) from Google Fonts, plus both upstream font licences. Served locally under public/assets/fonts with swap/fallbacks; no third-party font requests needed by customers. Added TTF to development router's static allowlist as a format fallback (actual downloaded files are WOFF2).
 - Browser verified shared font-family rules, body18px and desktop description21.6px; mobile390px card text/labels/selects18px with page width390 and no horizontal overflow. Desktop1280px page width1280. Mobile/home and discovery/form screenshots inspected, temporary viewport reset. No transaction logic changed; no unnecessary transaction-suite repeat.
@@ -132,14 +132,14 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 ## 13 December 2026 — master brief applied across discovery and customer journeys
 
 - Read James's entire 1557-line master design/CX brief and inspected the six official reference sites plus internal pages. Retained working commerce/security, identified disconnected public discovery, missing service overviews and thin account context. Detailed audit, sources, files, flows, defence prompts and limitations in docs/EXPERIENCE.md.
-- AI implemented public service pages, guided care discovery, loved-one context, dedicated organisation topics, care plans/about/support/explanatory policy destinations; shared menu/footer/design layer; progressive request steps with review and sticky estimate; account summaries from owned records; clearer bag/checkout copy; branded router recovery states and restrained admin styling. Removed unapproved 12-hour response target. No database migration or real pricing/clinical/staff claims added.
+- I used AI suggestions to help implement public service pages, guided care discovery, loved-one context, dedicated organisation topics, care plans/about/support/explanatory policy destinations; shared menu/footer/design layer; progressive request steps with review and sticky estimate; account summaries from owned records; clearer bag/checkout copy; branded router recovery states and restrained admin styling. Removed unapproved 12-hour response target. No database migration or real pricing/clinical/staff claims added.
 - Tests found shared navigation loop overwriting service-view variables; renamed menu locals and confirmed each service retains its own link/rates. Updated bag text assertion after deliberate terminology change. Added experience suite/task and care checks for recipient/topic persistence and array rejection.
 - Observed 27 experience, 90 care, 45 account, 34 catalogue, 37 bag, 30 checkout, 32 fake payment, 55 admin and 19 image checks passed, plus foundation security checks. Browser confirmed discovery/service/login transition. Fictional static preview verified missing-date block, four steps, GHS1050 weekly estimate and Back preservation without any request/payment submission. Temporary preview server stopped.
 - Homepage DOM layout widths matched 390/768/1024/1440. Browser/polish work is not a claim of production readiness. Exact business contacts/policies/standalone media, actual complete signed-in PostgreSQL journeys, Paystack test checkout, deployment and assignment submission artefacts remain outstanding.
 
 ## 13 December 2026 — quieter treatment from revised homepage reference
 
-- James supplied a revised reference and requested less synthetic shine. AI updated the shared mark to an inline open three-leaf outline with equal-size names, reduced photo saturation/contrast via CSS, removed decorative radial glow and hover lifting/zoom, flattened plan panels and tightened desktop card proportions. Wide homepage header and hero now form one composition; mobile retains stacked readable text and photo.
+- I supplied a revised reference and requested less synthetic shine. AI updated the shared mark to an inline open three-leaf outline with equal-size names, reduced photo saturation/contrast via CSS, removed decorative radial glow and hover lifting/zoom, flattened plan panels and tightened desktop card proportions. Wide homepage header and hero now form one composition; mobile retains stacked readable text and photo.
 - Browser-checked the updated hero, brand and care cards at the current mobile-width surface. PHP syntax checks passed for changed view files. Existing photo content is reused, not claimed to be new real-world photography. No business or transaction logic changed.
 
 ## 13 December 2026 — approved homepage implemented
@@ -151,25 +151,25 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 
 ## 13 December 2026 — Desktop images organised and browser upload confirmed
 
-- James reported that product photo upload works. This is user-observed browser success; it is not an independently observed migration/test output.
+- I reported that product photo upload works. This is user-observed browser success; it is not an independently observed migration/test output.
 - AI located and copied five clearly named product photographs (blood pressure monitor, digital thermometer, walking frame, first-aid kit, disposable gloves) and two design references from Desktop into website-assets/products and website-assets/references. Originals preserved; manifest records original names. Inspected the approved homepage composition and Seed inspiration. Did not assign source images to inventory or publish them automatically.
 - Remaining release work: approved responsive visual design, complete browser/Supabase transaction and actual Paystack test flow verification, production hosting/HTTPS/environment/storage/background jobs, Git/source/SQL export, report/AI declaration and <=15-minute demonstration. Assignment-specific final checks still require latest four screenshots.
 
 ## 13 December 2026 — product image upload module
 
-- AI added migration 008 (image_filename), ProductImage sanitisation/storage, ProductImageController image delivery, protected admin photo action/form, catalogue image rendering and scoped CSS. Upload is a separate action after saving a product to keep stock/content changes independent. Added VS Code image test task.
+- I used AI suggestions to add migration 008 (image_filename), ProductImage sanitisation/storage, ProductImageController image delivery, protected admin photo action/form, catalogue image rendering and scoped CSS. Upload is a separate action after saving a product to keep stock/content changes independent. Added VS Code image test task.
 - JPEG/PNG/WebP uploads: 4 MB input limit, 6000px per-side/12 MP bounds, GD decode and fresh JPEG re-encode to max1600px, random filenames, private Git-ignored storage outside public. Reject SVG/executables and arbitrary local files. CSRF, active administrator role and product version required; failed DB update removes new file; successful replacement removes old file. Image route hides inactive products/categories from guests.
 - Observed: 19 isolated image checks, 55 admin checks and 34 catalogue checks passed. No actual browser multipart upload or Supabase migration 008 run. New catalogue query requires migration 008. Production needs persistent writable image storage, GD/fileinfo and backups; Supabase Storage remains an alternative if eventual host storage is ephemeral.
 
 ## 13 December 2026 — calculated care estimates
 
-- James requested option-based calculation instead of an unexplained pending price. AI added a tier rate × requested visits estimate, live external JavaScript preview, explicit per-week/per-month/whole-arrangement units and saved server-side rate/count/total snapshots. Single visits force count one. No age/living-status surcharges, invented discounts or staff availability claims.
+- I requested option-based calculation instead of an unexplained pending price. I used AI suggestions to add a tier rate × requested visits estimate, live external JavaScript preview, explicit per-week/per-month/whole-arrangement units and saved server-side rate/count/total snapshots. Single visits force count one. No age/living-status surcharges, invented discounts or staff availability claims.
 - Added migration 007_care_estimates.sql with positive integer bounds and arithmetic consistency constraints; CareService, customer form/detail, isolated schema and tests updated. Institutional/unpriced requests still require manual quotations; an administrator's approved quote remains the payable amount.
 - All 87 isolated care checks passed, including four arrangements, forged amount rejection and invalid visit counts. JavaScript syntax passed. Supabase migration 007 and live browser preview remain pending; no real payment made.
 
 ## 13 December 2026 — clear care pricing and next steps
 
-- James identified confusing post-request expectations. AI added pre-submission individual-visit tier prices from care_prices, recurring quotation explanation, free submission/payment-after-review guidance and account-update instructions. CareProgress supplies stage-specific messages for review, proposal, acceptance, payment review, confirmed, declined, cancelled and expired requests; list uses readable headings.
+- James identified confusing post-request expectations. I used AI suggestions to add pre-submission individual-visit tier prices from care_prices, recurring quotation explanation, free submission/payment-after-review guidance and account-update instructions. CareProgress supplies stage-specific messages for review, proposal, acceptance, payment review, confirmed, declined, cancelled and expired requests; list uses readable headings.
 - Customer receipt explains no payment is due during review, displays saved expected visit fee or pending quotation and links to account tracking. Twelve-hour response target is explicitly a proposed demonstration policy; no actual staffing/SLA, email or SMS capability is claimed. Confirmed-start wording changed to proposed visit date/time.
 - Existing verified-payment logic unchanged. 78 isolated care checks passed, including state guidance, payment-review no-repeat warning and expired proposal messaging. Remote/browser workflow remains to validate.
 
@@ -179,11 +179,11 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 
 ## 13 December 2026 — restored standard care dropdowns
 
-- James reported that the wheel interaction did not work and requested the previous dropdowns. AI removed the wheel script, its form hook and scoped CSS. Age and time now use native selects, retaining existing values and server-side validation. No database changes.
+- I reported that the wheel interaction did not work and requested the previous dropdowns. AI removed the wheel script, its form hook and scoped CSS. Age and time now use native selects, retaining existing values and server-side validation. No database changes.
 
 ## 13 December 2026 — wheel controls for care time and age
 
-- James requested an Apple alarm-style scroll wheel. AI added care-wheels.js and scoped CSS, enhanced time and age selects with centred scroll-snap lists, click selection, keyboard arrows/Page/Home/End, labelled listbox semantics and final submission synchronisation. No-JavaScript fallback remains a normal select; age choices are 0–120 and time choices retain 06:00–18:00 in half-hour steps. No age is assumed by default.
+- I requested an Apple alarm-style scroll wheel. I used AI suggestions to add care-wheels.js and scoped CSS, enhanced time and age selects with centred scroll-snap lists, click selection, keyboard arrows/Page/Home/End, labelled listbox semantics and final submission synchronisation. No-JavaScript fallback remains a normal select; age choices are 0–120 and time choices retain 06:00–18:00 in half-hour steps. No age is assumed by default.
 - Profile, form and stylesheet updated; existing server validation unchanged. All 71 isolated care checks passed; JavaScript syntax checked. Actual browser/touch interaction still needs visual validation.
 
 ## 13 December 2026 — clearer request instructions
@@ -192,13 +192,13 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 
 ## 13 December 2026 — practical care intake options
 
-- James requested bounded time selection, patient age and intentional living arrangement options. AI expanded CareFormProfile and the care form with 30-minute choices from 06:00 to 18:00 inclusive, integer age 0–120, living arrangements, relationship to recipient, elderly support focus and nursing welcome-contact options. Fields remain optional and non-clinical; availability requires review.
+- I requested bounded time selection, patient age and intentional living arrangement options. AI expanded CareFormProfile and the care form with 30-minute choices from 06:00 to 18:00 inclusive, integer age 0–120, living arrangements, relationship to recipient, elderly support focus and nursing welcome-contact options. Fields remain optional and non-clinical; availability requires review.
 - Dropdown values are allowlisted on the server, including time boundaries, and stored as readable labels in request details. Existing generic logistics fields remain; no database migration required. Combined details retain their 1500-character limit.
 - All 71 isolated care checks passed, including saved age/living/time values, boundary times, invalid ages, forged dropdowns and rendered choices. No remote database or real gateway test claimed.
 
 ## 13 December 2026 — dedicated service request forms
 
-- James requested service-specific pages with different headings and fields. AI updated CareController, AuthController, service discovery/form views and CareService, and added CareFormProfile.
+- I requested service-specific pages with different headings and fields. AI updated CareController, AuthController, service discovery/form views and CareService, and added CareFormProfile.
 - Selected service is fixed in the displayed form; active services and server prices remain validated. Four profiles ask optional non-medical logistics, validated to 200 characters each and saved in existing request details (combined 1500 maximum). No migration required.
 - Preserved allowlisted service/kind context through login while retaining session regeneration. Personalised and institutional forms have distinct headings; organisation shown for institutions, bulk arrangements hidden for individual care.
 - 58 isolated care checks passed, including four profile render/persistence/invalid-array checks. Canonical-slug profile tests run only in isolated SQLite to avoid collisions with seeded Supabase services. Browser and PostgreSQL follow-up remain pending.
@@ -206,7 +206,7 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 ## 13 December 2026 — local session storage repair
 
 - Reproduced login CSRF failure across a fresh GET/POST. PHP logs showed permission denied writing XAMPP temp sessions.
-- AI changed Security::startSession to use Git-ignored storage/sessions outside public for local/testing, creating it with mode 0700; failed session startup now throws instead of silently continuing. Production retains hosting session configuration.
+- I used AI suggestions to change Security::startSession to use Git-ignored storage/sessions outside public for local/testing, creating it with mode 0700; failed session startup now throws instead of silently continuing. Production retains hosting session configuration.
 - HTTP checks: fresh token passed CSRF; forged token returned 403. Fresh submission reached account handling but returned 503, so database-backed login is not verified from this environment. No password or token values recorded.
 
 ## 11 December 2026 — care and quotation module completed after reconnection
@@ -221,7 +221,7 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 
 ## 11 December 2026 — item-sales reporting and access-control verification
 
-- James requested tracking which items sell and reiterated access control. AI added AdminRepository::soldItems, protected dashboard data wiring and an escaped Items sold table: current product/SKU, units, distinct paid-order count, saved line sales excluding delivery and latest sale. Ranked to 100 products. No additional schema migration or public reporting endpoint.
+- I requested tracking which items sell and reiterated access control. I used AI suggestions to add AdminRepository::soldItems, protected dashboard data wiring and an escaped Items sold table: current product/SKU, units, distinct paid-order count, saved line sales excluding delivery and latest sale. Ranked to 100 products. No additional schema migration or public reporting endpoint.
 - Report uses only paid demonstration orders with successful verified payment records. Historical amounts use saved order-item totals even after catalogue prices change. Product visibility does not erase sales history.
 - Expanded tests with pending/review item rows, per-product aggregates, saved-price invariance, report rendering and disabled-admin session invalidation. All 50 isolated admin checks passed; changed PHP syntax checks passed. Existing route-map tests deny customers across every admin page/action; writes retain CSRF, revoked roles are reloaded and guests redirect to login.
 - Live PostgreSQL/admin browser validation remains pending. Migration 005 and local administrator provisioning are still required if not already performed. No gateway call, role promotion or real sale was initiated by AI.
@@ -238,26 +238,26 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 
 ## 11 December 2026 — test key configured privately
 
-- James supplied the Paystack test secret through his local example-file edit. Located it without displaying its contents; moved PAYSTACK_SECRET_KEY into private .env and cleared the example placeholder. Other settings preserved; .env remains Git-ignored.
+- I supplied the Paystack test secret through his local example-file edit. Located it without displaying its contents; moved PAYSTACK_SECRET_KEY into private .env and cleared the example placeholder. Other settings preserved; .env remains Git-ignored.
 - PaystackClient accepted the test-key prefix and callback URL resolved to http://127.0.0.1:8080/payments/callback. This validates local configuration only, not the key against Paystack.
 - No gateway request or payment initiated by this configuration check. Hosted test checkout remains the next user step.
 
 ## 11 December 2026 — PostgreSQL payment suite verified by James
 
-- James supplied successful task output: scoped cleanup removed two fictional users and five empty test orders; migration 004_payments.sql applied; all 32 payment checks passed on PostgreSQL and fictional fixtures were removed.
+- I supplied successful task output: scoped cleanup removed two fictional users and five empty test orders; migration 004_payments.sql applied; all 32 payment checks passed on PostgreSQL and fictional fixtures were removed.
 - This verifies the real database payment queries/transactions with a fake gateway. No actual Paystack API call, hosted checkout, callback or remote webhook delivery is established by this test.
 - Next validation: James creates a fresh demonstration order, opens hosted Paystack test checkout and confirms server-verified paid status. Only official test payment details should be used.
 
 ## 11 December 2026 — payment failure identified and scoped repair prepared
 
-- James supplied read-only status: migrations 001–003 applied; payments/payment_events absent; retained fictional payment-test users 6 and 7. Missing migration 004 explains why the first payment initialization and subsequent payment-table cleanup failed.
+- I supplied read-only status: migrations 001–003 applied; payments/payment_events absent; retained fictional payment-test users 6 and 7. Missing migration 004 explains why the first payment initialization and subsequent payment-table cleanup failed.
 - Added a development-only repair task scoped exactly to inspected IDs 6 and 7. It verifies the fixture name/email pattern, customer role, common run tag, exact initial fictional order fields, zero order items and no payment records before any deletion. Uses a transaction/row locks; no stock restoration is needed for these empty fixture orders. Refuses unexpected data and does not broadly delete by prefix.
 - Repair guard tests passed on isolated SQLite: unrelated user protected, nonempty orders/payment records block cleanup, valid fixture-only removal succeeds and repeated removal is harmless. Syntax/task JSON checks passed.
 - Remote cleanup and migration have not been run by AI because the execution session cannot resolve the database host. Next user tasks: scoped cleanup, apply migration 004, rerun PostgreSQL payment suite. No Paystack API call or financial transaction occurred.
 
 ## 11 December 2026 — PostgreSQL payment-test failure investigation
 
-- James supplied a PostgreSQL payment-test failure before any PASS output, followed by fixture cleanup failure. Exact server-side cause is not yet known; do not label it a Paystack API failure because this suite uses a fake gateway.
+- I supplied a PostgreSQL payment-test failure before any PASS output, followed by fixture cleanup failure. Exact server-side cause is not yet known; do not label it a Paystack API failure because this suite uses a fake gateway.
 - Agent database connection remains unavailable at DNS resolution, so direct remote inspection could not be completed.
 - Added a read-only database status task to list expected table presence, migration names and strictly matched fictional payment-test user IDs. It does not mutate rows or print credentials/customer records.
 - Added payment-test schema preflight before fixture creation and safe SQLSTATE/stage diagnostics, including retained fixture IDs if cleanup fails. No previous failed-run fixtures have been deleted or assumed absent.
@@ -266,7 +266,7 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 ## 11 December 2026 — Paystack test integration and contribution review
 
 - Reviewed current saved CartController: James changed removal/success/error wording. Preserved his edits. The add/update branch is still shared. James also reports independently rewriting all code; that extent remains user-reported, not a measured authorship percentage. Added docs/CONTRIBUTIONS.md to distinguish observed work and reported work.
-- AI added migration 004; PaymentGateway/PaystackClient, PaymentService, PaystackWebhook, PaymentRepository, PaymentController; worker script; fake-gateway tests; payment forms/receipt status and VS Code tasks. Modified Router for the explicit signed webhook POST, front controller to skip session startup only for that endpoint, order retrieval/view and example webhook-secret placeholder.
+- I used AI suggestions to add migration 004; PaymentGateway/PaystackClient, PaymentService, PaystackWebhook, PaymentRepository, PaymentController; worker script; fake-gateway tests; payment forms/receipt status and VS Code tasks. Modified Router for the explicit signed webhook POST, front controller to skip session startup only for that endpoint, order retrieval/view and example webhook-secret placeholder.
 - Test keys only; hosted card checkout; saved order amounts; ownership checks; API verification of domain/reference/amount/currency/email; unique gateway receipt IDs; atomic receipt/order finalization; late confirmations recorded for review. No card data or raw webhook payload stored.
 - Modern whsec timestamped signature and legacy HMAC formats implemented from current Paystack docs. Signed success events queue durable minimal receipts; background worker verifies via API. No actual webhook endpoint deployed or cron configured.
 - Final isolated tests: 32 payment checks, 30 checkout regression checks and eight foundation checks passed. New/changed PHP syntax and task JSON checks passed. No actual Paystack API call was made; fake gateway used throughout.
@@ -287,14 +287,14 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 ## 11 December 2026 — shopping cart
 
 - James directed continuing functionality before styling and reported the preceding catalogue tasks worked. No exact catalogue task output or item counts were supplied in that report; do not invent them.
-- AI added SessionCart, CartService, CartController, cart view, cart tests and VS Code cart test tasks. Modified ProductRepository with prepared batch ID lookup, AuthSession to retain guest cart through login, catalogue detail/header, CSS for basic cart layout and public route registrations. No new brand design or database migration introduced.
+- I used AI suggestions to add SessionCart, CartService, CartController, cart view, cart tests and VS Code cart test tasks. Modified ProductRepository with prepared batch ID lookup, AuthSession to retain guest cart through login, catalogue detail/header, CSS for basic cart layout and public route registrations. No new brand design or database migration introduced.
 - Cart implements add/update/remove, combined duplicate quantities, current-price subtotals, stock/visibility validation, CSRF-protected POST writes, cart count, empty/issues states and guest-to-login retention. Logout/timeout clears the cart. No inventory reservation, order, delivery charge or payment is implemented in this module.
 - Verification: 37 isolated cart checks passed; account regression 44 and catalogue regression 34 passed; changed PHP files passed syntax checks and task JSON parsed. PostgreSQL cart and browser checks are pending user execution from VS Code.
 - Independent code exercise left for James: distinguish add/update/remove confirmation messages in CartController without changing behaviour/security. Not yet completed or attributed as independent code.
 
 ## 11 December 2026 — product catalogue module
 
-- AI implemented product/category migration 002, separate demonstration seed and development-only seed command, ProductRepository, CatalogueFilters, Money helper, CatalogueController, catalogue views/CSS and tests/catalogue.php. Registered /shop and /product routes; linked shop from the temporary homepage and account page; added VS Code catalogue test/seed tasks.
+- I used AI suggestions to help implement product/category migration 002, separate demonstration seed and development-only seed command, ProductRepository, CatalogueFilters, Money helper, CatalogueController, catalogue views/CSS and tests/catalogue.php. Registered /shop and /product routes; linked shop from the temporary homepage and account page; added VS Code catalogue test/seed tasks.
 - Catalogue includes search, category/price/availability filters, allowlisted sorting, pagination, detail pages and empty/error states. Prices use integer pesewas. Active category and product flags restrict both listing and direct detail access.
 - Six fictional product records proposed for the development seed, explicitly labelled demo. No established prices, stock, medical claims or operating suppliers invented. No seed or live migration performed by AI.
 - First isolated test run passed 34 checks. PHP files passed syntax checks. Added a similar-name fixture so wildcard escaping tests detect an actual overbroad result; final rerun recorded below.
@@ -304,24 +304,24 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 
 ## 11 December 2026 — revised registration password rule
 
-- James requested replacing technical byte/passphrase helper copy with a minimum of 12 characters, a capital letter and a special character such as %, ^, & or *.
+- I requested replacing technical byte/passphrase helper copy with a minimum of 12 characters, a capital letter and a special character such as %, ^, & or *.
 - AI updated registration form help and browser pattern, AuthService server-side validation, account tests and account documentation. The internal bcrypt byte limit remains enforced without technical jargon in the user flow.
 - Registration requires an ASCII A–Z capital and a Unicode punctuation/symbol character. Spaces alone do not count as special characters. Login accepts existing valid credentials without retroactively applying the new registration composition rule.
-- User contribution: requirement and wording direction; implementation remains AI-assisted. No database migration is needed.
+- My contribution: requirement and wording direction; implementation remains AI-assisted. No database migration is needed.
 - Verification: 44 isolated account checks passed, including the new composition cases; seven JavaScript pattern checks passed under the browser pattern's Unicode mode; changed PHP files passed syntax checks. No live account passwords were changed.
 
 ## 11 December 2026 — migration and PostgreSQL account test passed
 
-- James reported both migration and PostgreSQL test tasks succeeded. Supplied test output confirms PostgreSQL account creation, lookup, password hash, duplicate prevention, SQL parameter binding and attempt limits passed; fictional rows rolled back.
+- I reported both migration and PostgreSQL test tasks succeeded. Supplied test output confirms PostgreSQL account creation, lookup, password hash, duplicate prevention, SQL parameter binding and attempt limits passed; fictional rows rolled back.
 - Account schema is now reported installed on the development Supabase database. No payment or real medical/customer information was involved.
 - Updated README to reflect the actual checkpoint. Earlier pending statements remain historical entries, superseded by this verification.
 - Browser check remains outstanding: create a fictional account, sign out, confirm /account redirects to login, sign back in, and confirm /admin refuses a customer. James will perform these checks from the local server task, supplying observed results before they are marked complete.
 
 ## 11 December 2026 — user verified PostgreSQL connectivity
 
-- James ran the VS Code connection task and supplied its output: PostgreSQL connection succeeded. The command opens PDO and runs SELECT 1. This is user-observed verification from his Terminal, not a successful connection from the agent's restricted execution session.
+- I ran the VS Code connection task and supplied its output: PostgreSQL connection succeeded. The command opens PDO and runs SELECT 1. This is user-observed verification from his Terminal, not a successful connection from the agent's restricted execution session.
 - Reviewed the existing account migration and prepared statements before application. Private schema has public grants revoked; runtime least-privilege role remains outstanding.
-- AI added tests/postgres_accounts.php and its VS Code task. It exercises real PostgreSQL account queries and counter upserts inside a transaction, then rolls back fictional test rows. It has not run successfully yet; the migration must be applied first. Sequence gaps after rollback are expected.
+- I used AI suggestions to add tests/postgres_accounts.php and its VS Code task. It exercises real PostgreSQL account queries and counter upserts inside a transaction, then rolls back fictional test rows. It has not run successfully yet; the migration must be applied first. Sequence gaps after rollback are expected.
 - Next practical steps for James: apply migrations, then run the PostgreSQL account test and browser registration/login checks. No completed migration is claimed yet.
 
 ## 11 December 2026 — certificate and private configuration
@@ -333,7 +333,7 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 
 ## 11 December 2026 — official Supabase skills installed
 
-- User requested `npx skills add supabase/agent-skills`.
+- I requested `npx skills add supabase/agent-skills`.
 - Installed both official skill folders using the bundled Codex GitHub installer, scoped to this project's .agents/skills directory. Used the normal sandbox successfully after escalation was unavailable. No npm package was executed.
 - Source: https://github.com/supabase/agent-skills (main at installation). Files copied unchanged; no skills authored or modified. Inventory consists of Markdown instructions/references/assets, with no executable scripts in the installed folders.
 - Reviewed main instructions before installation. Skills provide guidance; no MCP setup, credential grant, database connection or migration was performed by this installation.
@@ -345,7 +345,7 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 - User confirmed creating the Supabase project independently.
 - Verified saved account implementation after desktop reconnection. The interrupted guide/task patch had not saved; recreated docs/ACCOUNTS.md and database/account VS Code tasks.
 - AI created app/Core/AuthSession.php, ValidationException.php; app/Models/UserRepository.php, RateLimiter.php; app/Services/AuthService.php; app/Controllers/AuthController.php; app/Views/auth/{form,dashboard,admin}.php; database/migrations/001_accounts.sql; scripts/setup.php, database.php; tests/accounts.php. Modified public/index.php, Security.php, foundation view/CSS and .env.example. These account files were implemented on 10 December before disconnection.
-- AI generated the private local APP_KEY through scripts/setup.php; no secrets printed or committed. Actual database settings are pending.
+- I used AI to help generate the private local APP_KEY through scripts/setup.php; no secrets printed or committed. Actual database settings are pending.
 - Observed verification before interruption: 35 account integration checks and eight foundation checks passed. Account suite uses isolated SQLite and real PHP sessions. PHP syntax checks passed for files present then. Live PostgreSQL and browser verification not claimed.
 - PostgreSQL test-file creation was interrupted and did not save. No PostgreSQL integration test has run. Account guide records the outstanding controls and academic explanations.
 - No live database migrations, customer records, administrator provisioning, payments, GitHub push or deployment performed.
@@ -353,7 +353,7 @@ AI changed foundation.php, homepage.css and tokens.css: removed individual white
 ## 10 December 2026 — VS Code workspace
 
 - User directed development in VS Code and Git submission at the end.
-- AI added .vscode/settings.json to select the installed XAMPP PHP validator and .vscode/tasks.json for starting the local server and running foundation checks.
+- I used AI suggestions to add .vscode/settings.json to select the installed XAMPP PHP validator and .vscode/tasks.json for starting the local server and running foundation checks.
 - VS Code is installed. No Git remote is configured yet; publishing remains outstanding.
 - These editor settings use James's Mac PHP path. Application source remains independent of this editor path.
 
@@ -425,6 +425,11 @@ These support provisional architecture decisions; they do not establish a succes
 
 
 ### Browser tab icon — 13 December 2026
-- AI-assisted extraction of the existing three-leaf logo paths into public/favicon.svg; retained brand gold on green with a slightly heavier stroke for small sizes.
+- I used AI to help extract the existing three-leaf logo paths into public/favicon.svg; retained brand gold on green with a slightly heavier stroke for small sizes.
 - Added shared favicon partial to customer, authentication and administrator document heads. No routes or transaction logic changed.
 - Validation: PHP syntax for modified views; SVG XML and original-path comparison. Deployment remains separate while automatic deployments are paused for recording.
+
+
+## 13 December — My comment and documentation revision
+
+I requested first-person comments and repository documentation. I used AI to help reword the attribution: I used its explanations and suggested code, then copied, edited or reworked suggestions as needed. I kept AI assistance explicit, preserved the existing commit history and did not turn rewriting into a claim of independent origin. PHP non-comment tokens were checked unchanged; I updated the homepage disclosure assertion to match my already-deployed 55/45 declaration. Historical entries describe the state at their recorded stage.

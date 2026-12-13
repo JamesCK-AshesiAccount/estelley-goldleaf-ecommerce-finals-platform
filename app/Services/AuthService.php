@@ -5,7 +5,7 @@ use App\Core\ValidationException;
 use App\Models\UserRepository;
 use App\Models\RateLimiter;
 
-/** AI-assisted account rules; independent of HTML and HTTP redirects. */
+/** I used AI explanations and suggestions to help with this part: account rules; independent of HTML and HTTP redirects. */
 final class AuthService
 {
     private const PASSWORD_OPTIONS = ['cost' => 12];

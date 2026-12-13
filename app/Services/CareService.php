@@ -4,7 +4,7 @@ namespace App\Services;
 use App\Core\{Money,ValidationException};
 use PDO;
 
-// AI-assisted service requests and quotation acceptance. Prices always come from the server.
+// I used AI explanations and suggestions to help with this part: service requests and quotation acceptance. Prices always come from the server.
 final class CareService
 {
     public const TIERS=['essential'=>'Essential Care','signature'=>'Signature Care','goldleaf_private'=>'Goldleaf Private'];

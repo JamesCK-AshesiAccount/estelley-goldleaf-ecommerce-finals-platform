@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Core;
 
-/** AI-assisted session lifecycle. Store identity only; reload roles from the database. */
+/** I used AI explanations and suggestions to help with this part: session lifecycle. Store identity only; reload roles from the database. */
 final class AuthSession
 {
     public const IDLE_SECONDS = 1800;

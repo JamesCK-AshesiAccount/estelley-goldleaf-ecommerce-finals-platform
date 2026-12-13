@@ -5,7 +5,7 @@ use App\Core\{Database, SessionCart, ValidationException};
 use App\Models\OrderRepository;
 use App\Services\{AccountAccess, CheckoutService, ReservationService};
 
-// AI-assisted checkout HTTP flow. Customers can only read or cancel their own orders.
+// I used AI explanations and suggestions to help with this part: checkout HTTP flow. Customers can only read or cancel their own orders.
 final class CheckoutController
 {
     public function __construct(private ?\PDO $db = null) {}

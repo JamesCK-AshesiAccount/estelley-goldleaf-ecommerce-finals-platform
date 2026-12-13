@@ -1,5 +1,5 @@
 <?php
-// AI-assisted product editor. Available stock changes use their own audited action.
+// I used AI explanations and suggestions to help with this part: product editor. Available stock changes use their own audited action.
 use App\Core\Security; require __DIR__.'/header.php';
 ?>
 <p><a href="/admin/products">← Back to products</a></p><h1><?= $product?'Edit product.':'Add product.' ?></h1>

@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Controllers;
 
-/** AI-assisted homepage implementation based on the approved design reference. */
+/** I used AI explanations and suggestions to help with this part: homepage implementation based on the approved design reference. */
 final class FoundationController
 {
     public function index(): void

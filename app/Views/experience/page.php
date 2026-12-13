@@ -1,5 +1,5 @@
 <?php
-// AI-assisted source; student edits and contribution evidence are recorded in docs/CONTRIBUTIONS.md.
+// I used AI to help me understand and draft this file, then copied, edited or reworked its suggestions as needed. My contribution notes are in docs/CONTRIBUTIONS.md.
  use App\Core\Security; require dirname(__DIR__).'/catalogue/header.php'; ?>
 <p class="eyebrow">Estelley Goldleaf</p><h1><?= Security::escape($heading) ?></h1>
 <?php if ($page==='plans'): ?>

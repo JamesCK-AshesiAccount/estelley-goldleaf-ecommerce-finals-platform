@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-/** AI-assisted front controller: the single entry point for application requests. */
+/** I used AI explanations and suggestions to help with this part: front controller: the single entry point for application requests. */
 ini_set('display_errors', '0');
 ini_set('log_errors', '1');
 set_exception_handler(function (Throwable $error): void {

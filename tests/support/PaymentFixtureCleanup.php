@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-// AI-assisted repair for known, inspected test IDs. Never clean by an email prefix alone.
+// I used AI explanations and suggestions to help with this part: repair for known, inspected test IDs. Never clean by an email prefix alone.
 final class PaymentFixtureCleanup
 {
     public static function run(PDO $db, array $ids): array

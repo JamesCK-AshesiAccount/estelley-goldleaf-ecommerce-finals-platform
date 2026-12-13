@@ -5,7 +5,7 @@ use App\Core\{Config, Database, ValidationException};
 use App\Models\PaymentRepository;
 use App\Services\{AccountAccess, PaymentGateway, PaystackClient, PaymentService, PaystackWebhook};
 
-// AI-assisted test payment endpoints. Browser forms use CSRF; the webhook uses signatures.
+// I used AI explanations and suggestions to help with this part: test payment endpoints. Browser forms use CSRF; the webhook uses signatures.
 final class PaymentController
 {
     public function __construct(private ?\PDO $db = null, private ?PaymentGateway $gateway = null) {}

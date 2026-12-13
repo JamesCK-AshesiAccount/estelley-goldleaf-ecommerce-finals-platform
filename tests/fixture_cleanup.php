@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted guard checks: unrelated accounts and orders must survive repair.
+// I used AI explanations and suggestions to help with this part: guard checks: unrelated accounts and orders must survive repair.
 require __DIR__ . '/support/PaymentFixtureCleanup.php';
 $db = new PDO('sqlite::memory:', null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);
 $db->exec("ATTACH DATABASE ':memory:' AS estelley");

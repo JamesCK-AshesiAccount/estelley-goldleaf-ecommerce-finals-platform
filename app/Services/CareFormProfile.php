@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Services;
 
-// AI-assisted form questions. Ask about logistics, never medical history.
+// I used AI explanations and suggestions to help with this part: form questions. Ask about logistics, never medical history.
 final class CareFormProfile
 {
     public static function forSlug(string $slug): array

@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Services;
 use App\Core\{Money, ValidationException};
 
-// AI-assisted: check the URL filters before they reach the database query.
+// I used AI explanations and suggestions to help with this part: check the URL filters before they reach the database query.
 final class CatalogueFilters
 {
     public const SORTS = ['name' => 'Name', 'price_asc' => 'Price: low to high', 'price_desc' => 'Price: high to low', 'newest' => 'Newest'];

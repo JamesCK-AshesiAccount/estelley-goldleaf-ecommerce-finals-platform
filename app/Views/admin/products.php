@@ -1,5 +1,5 @@
 <?php
-// AI-assisted management list. Hiding a product preserves its order history.
+// I used AI explanations and suggestions to help with this part: management list. Hiding a product preserves its order history.
 use App\Core\{Security,Money}; require __DIR__.'/header.php';
 ?>
 <h1>Products &amp; stock.</h1><p><a href="/admin/product">Add product →</a> · <a href="/admin/categories">Manage categories</a></p>

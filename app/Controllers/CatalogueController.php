@@ -5,7 +5,7 @@ use App\Core\{Database, ValidationException};
 use App\Models\ProductRepository;
 use App\Services\CatalogueFilters;
 
-// AI-assisted: receive filters, ask the model for products and render the page.
+// I used AI explanations and suggestions to help with this part: receive filters, ask the model for products and render the page.
 final class CatalogueController
 {
     public function __construct(private ?\PDO $db = null) {}

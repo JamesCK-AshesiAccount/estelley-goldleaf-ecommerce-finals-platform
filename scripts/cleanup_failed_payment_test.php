@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted targeted repair. IDs 6 and 7 came from James's read-only status output.
+// I used AI explanations and suggestions to help with this part: targeted repair. IDs 6 and 7 came from my read-only status output.
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 require dirname(__DIR__) . '/bootstrap.php';
 require dirname(__DIR__) . '/tests/support/PaymentFixtureCleanup.php';

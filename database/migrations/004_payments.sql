@@ -1,4 +1,4 @@
--- AI-assisted payment records. Store the receipt fields we need, not card details.
+-- I used AI explanations and suggestions to help with this part: payment records. Store the receipt fields we need, not card details.
 CREATE TABLE estelley.payments (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     order_id BIGINT NOT NULL UNIQUE REFERENCES estelley.orders(id) ON DELETE RESTRICT,

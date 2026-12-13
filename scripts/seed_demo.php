@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted: add clearly marked demo products to a development database only.
+// I used AI explanations and suggestions to help with this part: add clearly marked demo products to a development database only.
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 require dirname(__DIR__) . '/bootstrap.php';
 use App\Core\{Config, Database};

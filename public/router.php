@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-/** AI-assisted local development server router; expose only public assets. */
+/** I used AI explanations and suggestions to help with this part: local development server router; expose only public assets. */
 $path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?: '/';
 $root = realpath(__DIR__ . '/assets');
 $file = realpath(__DIR__ . $path);

@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Core;
 
-/** AI-assisted shared safeguards. Escape output at the HTML boundary. */
+/** I used AI explanations and suggestions to help with this part: shared safeguards. Escape output at the HTML boundary. */
 final class Security
 {
     public static function escape(string $value): string

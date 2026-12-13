@@ -5,7 +5,7 @@ use App\Core\{SessionCart, ValidationException};
 use App\Models\{OrderRepository, ProductRepository};
 use PDO;
 
-// AI-assisted checkout rules. No gateway call belongs inside this transaction.
+// I used AI explanations and suggestions to help with this part: checkout rules. No gateway call belongs inside this transaction.
 final class CheckoutService
 {
     public const DEMO_DELIVERY_FEE = 3000;

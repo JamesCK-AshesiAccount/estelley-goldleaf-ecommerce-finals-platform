@@ -1,4 +1,4 @@
-// AI-assisted progressive form. Values stay in the same controls when moving backwards.
+// I used AI explanations and suggestions to help with this part: progressive form. Values stay in the same controls when moving backwards.
 const careForm = document.querySelector('[data-care-form]');
 if (careForm && !document.querySelector('.form-errors')) {
     const steps = [...careForm.querySelectorAll('[data-care-step]')];

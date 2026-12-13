@@ -1,5 +1,5 @@
 <?php
-// AI-assisted source; student edits and contribution evidence are recorded in docs/CONTRIBUTIONS.md.
+// I used AI to help me understand and draft this file, then copied, edited or reworked its suggestions as needed. My contribution notes are in docs/CONTRIBUTIONS.md.
  // Homepage product presentation; product details and checkout use the existing shop routes.
 $productUrl='/product?'.http_build_query(['slug'=>$product['slug']]);
 ?>

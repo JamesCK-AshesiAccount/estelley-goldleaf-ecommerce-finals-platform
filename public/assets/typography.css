@@ -1,4 +1,4 @@
-/* AI-assisted shared type scale: warm headings and comfortably readable everyday text. */
+/* I used AI explanations and suggestions to help with this part: shared type scale: warm headings and comfortably readable everyday text. */
 @import url('/assets/fonts/faces.css');
 :root { --font-editorial:'Libre Caslon Text','Baskerville','Palatino Linotype',serif; --font-ui:'Source Sans 3','Gill Sans','Trebuchet MS',sans-serif; font-family:var(--font-ui); font-size:112.5%; }
 body { font-family:var(--font-ui); font-size:1rem; font-weight:400; line-height:1.65; }

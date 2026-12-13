@@ -1,4 +1,4 @@
--- AI-assisted account foundation, 10 December 2026. No real customer/demo accounts.
+-- I used AI explanations and suggestions to help with this part: account foundation, 10 December 2026. No real customer/demo accounts.
 -- Run once, using the migration CLI. Keep this schema out of Supabase exposed schemas.
 CREATE SCHEMA IF NOT EXISTS estelley;
 REVOKE ALL ON SCHEMA estelley FROM PUBLIC;

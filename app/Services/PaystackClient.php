@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Services;
 use App\Core\Config;
 
-// AI-assisted server-only API client. Live keys are deliberately rejected.
+// I used AI explanations and suggestions to help with this part: server-only API client. Live keys are deliberately rejected.
 final class PaystackClient implements PaymentGateway
 {
     private string $key;

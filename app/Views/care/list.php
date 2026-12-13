@@ -1,5 +1,5 @@
 <?php
-// AI-assisted customer-owned/admin care lists.
+// I used AI explanations and suggestions to help with this part: customer-owned/admin care lists.
 use App\Core\Security; use App\Services\CareService;
 require dirname(__DIR__).($admin?'/admin/header.php':'/catalogue/header.php');
 ?>

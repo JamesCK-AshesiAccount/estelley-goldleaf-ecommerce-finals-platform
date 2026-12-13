@@ -1,4 +1,4 @@
-/* AI-assisted catalogue layout. Product imagery awaits approved business assets. */
+/* I used AI explanations and suggestions to help with this part: catalogue layout. Product imagery awaits approved business assets. */
 .shop-header { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.5rem 5vw; border-bottom: 1px solid #dddcd0; }
 .shop-header nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .shop-main { max-width: 82rem; margin: 0 auto; padding: 2.5rem 5vw 5rem; }

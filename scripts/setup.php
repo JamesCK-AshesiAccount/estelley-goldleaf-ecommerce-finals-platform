@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-/** AI-assisted local-only configuration creation. Never prints generated secrets. */
+/** I used AI explanations and suggestions to help with this part: local-only configuration creation. Never prints generated secrets. */
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 $root = dirname(__DIR__);
 $path = $root . '/.env';

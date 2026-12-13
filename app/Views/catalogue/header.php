@@ -1,5 +1,5 @@
 <?php
-// AI-assisted shared customer navigation based on the approved reference.
+// I used AI explanations and suggestions to help with this part: shared customer navigation based on the approved reference.
 use App\Core\Security;
 ?>
 <!doctype html>

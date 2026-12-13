@@ -1,4 +1,4 @@
-/* AI-assisted temporary checkpoint styling; not a new brand design. */
+/* I used AI explanations and suggestions to help with this part: temporary checkpoint styling; not a new brand design. */
 :root { color-scheme: light; font-family: var(--font-ui); color: #223e33; background: #f8f6ef; }
 body { margin: 0; }
 main { max-width: 48rem; margin: 8vh auto; padding: clamp(1.5rem, 5vw, 4rem); }

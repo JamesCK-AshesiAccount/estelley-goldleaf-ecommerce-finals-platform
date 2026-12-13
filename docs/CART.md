@@ -58,6 +58,6 @@ Run VS Code task Estelley: test PostgreSQL cart. It creates uniquely tagged fict
 
 ## Independent implementation exercise
 
-Objective: make the cart success message clearer. In CartController::change, keep the removal message, use a distinct message for adding an item, and use another for updating a quantity. Do not change CSRF checks, prices, quantities or redirect behaviour. Test add/update/remove in the browser and show your actual edit for review. This is left for James to attempt; no independent code contribution is recorded until observed.
+Objective: make the cart success message clearer. In CartController::change, keep the removal message, use a distinct message for adding an item, and use another for updating a quantity. Do not change CSRF checks, prices, quantities or redirect behaviour. Test add/update/remove in the browser and show your actual edit for review. I kept this as an independent exercise; I record completed changes separately from the AI suggestions.
 
-Next module: checkout delivery details, order snapshots and inventory integrity. Payment gateway integration follows that foundation. Styling remains deferred at James's direction.
+Next module: checkout delivery details, order snapshots and inventory integrity. Payment gateway integration follows that foundation. Styling remains deferred at my direction.

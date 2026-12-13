@@ -1,5 +1,5 @@
 <?php
-// AI-assisted customer order list. The model filters by the authenticated customer.
+// I used AI explanations and suggestions to help with this part: customer order list. The model filters by the authenticated customer.
 use App\Core\{Security, Money};
 require dirname(__DIR__) . '/catalogue/header.php';
 ?>

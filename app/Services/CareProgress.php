@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Services;
 
-// AI-assisted customer-facing explanations; payment remains verified by PaymentService.
+// I used AI explanations and suggestions to help with this part: customer-facing explanations; payment remains verified by PaymentService.
 final class CareProgress
 {
     public static function message(array $request): array

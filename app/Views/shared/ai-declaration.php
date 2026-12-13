@@ -1,5 +1,5 @@
 <?php
-// AI-assisted disclosure based on the student's reported estimates, not measured authorship.
+// I used AI explanations and suggestions to help with this part: disclosure based on my self-reported estimates, not measured authorship.
 $declarationHomepage = $homepage ?? false;
 $declarationAi = $declarationHomepage ? 55 : 50;
 $declarationStudent = 100 - $declarationAi;

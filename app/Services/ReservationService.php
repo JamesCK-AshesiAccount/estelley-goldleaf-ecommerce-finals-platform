@@ -5,7 +5,7 @@ use App\Core\ValidationException;
 use App\Models\OrderRepository;
 use PDO;
 
-// AI-assisted: cancellation and expiry restore each reservation at most once.
+// I used AI explanations and suggestions to help with this part: cancellation and expiry restore each reservation at most once.
 final class ReservationService
 {
     public function __construct(private readonly PDO $db) {}

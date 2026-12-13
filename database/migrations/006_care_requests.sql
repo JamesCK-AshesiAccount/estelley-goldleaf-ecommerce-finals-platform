@@ -1,4 +1,4 @@
--- AI-assisted service/quotation workflows. Orders keep using the existing payment ledger.
+-- I used AI explanations and suggestions to help with this part: service/quotation workflows. Orders keep using the existing payment ledger.
 ALTER TABLE estelley.orders ADD COLUMN kind VARCHAR(20) NOT NULL DEFAULT 'product' CHECK (kind IN ('product','service','quotation'));
 ALTER TABLE estelley.orders ADD COLUMN order_summary VARCHAR(300) NOT NULL DEFAULT 'Product purchase';
 CREATE TABLE estelley.care_services (

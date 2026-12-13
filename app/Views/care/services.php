@@ -1,5 +1,5 @@
 <?php
-// AI-assisted service discovery. All prices are clearly identified demonstration fees.
+// I used AI explanations and suggestions to help with this part: service discovery. All prices are clearly identified demonstration fees.
 use App\Core\{Security,Money}; use App\Services\CareService; require dirname(__DIR__).'/catalogue/header.php';
 ?>
 <p class="eyebrow">Our care · Greater Accra</p><h1>Care, wherever life finds you.</h1><p class="lead">Explore the support that fits your situation. Every arrangement is reviewed before you accept and pay.</p><p><a class="text-link" href="/find-care">Not sure what you need? Find your care →</a></p>

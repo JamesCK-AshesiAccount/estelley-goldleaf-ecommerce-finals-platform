@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted cart tests. --postgres uses development data inside a rolled-back transaction.
+// I used AI explanations and suggestions to help with this part: cart tests. --postgres uses development data inside a rolled-back transaction.
 ob_start();
 require dirname(__DIR__) . '/bootstrap.php';
 use App\Core\{Config, Database, Security, SessionCart, AuthSession, Router, ValidationException};

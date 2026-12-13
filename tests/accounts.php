@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-/** AI-assisted integration checks. SQLite is isolated test infrastructure only.
+/** I used AI explanations and suggestions to help with this part: integration checks. SQLite is isolated test infrastructure only.
  * PostgreSQL migration syntax and live Supabase connectivity require separate checks.
  */
 ob_start();

@@ -2,7 +2,7 @@
 declare(strict_types=1);
 namespace App\Core;
 
-/** AI-assisted foundation, 10 Dec 2026. See docs/DEVELOPMENT_LOG.md. */
+/** I used AI explanations and suggestions to help with this part: foundation, 10 Dec 2026. See docs/DEVELOPMENT_LOG.md. */
 final class Config
 {
     private static array $values = [];

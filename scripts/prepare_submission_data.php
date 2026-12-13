@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted, scoped submission preparation: preserve images; hide two inspected test fixtures.
+// I used AI explanations and suggested code for scoped submission preparation: preserve images; hide two inspected test fixtures.
 require dirname(__DIR__).'/bootstrap.php';
 use App\Core\{Config,Database};
 use App\Services\ProductImage;

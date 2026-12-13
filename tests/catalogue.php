@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted tests. Use --postgres after migration to check the actual database too.
+// I used AI explanations and suggestions to help with this part: tests. Use --postgres after migration to check the actual database too.
 ob_start();
 require dirname(__DIR__) . '/bootstrap.php';
 use App\Core\{Config, Database, Money, ValidationException};

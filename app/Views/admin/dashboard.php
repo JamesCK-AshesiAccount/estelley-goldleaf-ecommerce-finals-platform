@@ -1,5 +1,5 @@
 <?php
-// AI-assisted dashboard: verified test receipts only, with no invented sales.
+// I used AI explanations and suggestions to help with this part: dashboard: verified test receipts only, with no invented sales.
 use App\Core\{Security,Money}; require __DIR__.'/header.php';
 ?>
 <h1>Sales dashboard.</h1>

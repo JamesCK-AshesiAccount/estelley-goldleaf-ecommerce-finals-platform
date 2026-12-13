@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Core;
 use PDO;
 
-/** AI-assisted PDO factory. Never send credentials or connection errors to a page. */
+/** I used AI explanations and suggestions to help with this part: PDO factory. Never send credentials or connection errors to a page. */
 final class Database
 {
     public static function connect(): PDO

@@ -1,5 +1,5 @@
 <?php
-// AI-assisted category management. Keep category history instead of deleting it.
+// I used AI explanations and suggestions to help with this part: category management. Keep category history instead of deleting it.
 use App\Core\Security; require __DIR__.'/header.php';
 ?>
 <h1>Categories.</h1><p>Hiding a category also hides its products from customer browsing.</p>

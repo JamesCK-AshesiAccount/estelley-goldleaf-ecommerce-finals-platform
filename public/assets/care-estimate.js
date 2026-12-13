@@ -1,4 +1,4 @@
-// AI-assisted estimate preview. The server recalculates and saves its own amount.
+// I used AI explanations and suggestions to help with this part: estimate preview. The server recalculates and saves its own amount.
 const estimate = document.querySelector('[data-care-estimate]');
 if (estimate) {
     const form = estimate.closest('form');

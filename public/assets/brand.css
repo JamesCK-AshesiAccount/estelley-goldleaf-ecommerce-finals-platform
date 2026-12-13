@@ -1,4 +1,4 @@
-/* AI-assisted styling translated from the approved Estelley Goldleaf reference. */
+/* I used AI explanations and suggestions to help with this part: styling translated from the approved Estelley Goldleaf reference. */
 :root { --ink:#173923; --ivory:#f8f5ef; --gold:#b99752; --muted:#566155; color:var(--ink); background:var(--ivory); font-family:var(--font-ui); }
 html { scroll-behavior:smooth; scroll-padding-top:2rem; }
 body { background:var(--ivory); }

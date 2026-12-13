@@ -1,5 +1,5 @@
 #!/bin/sh
-# AI-assisted: stage the public CA for Apache's unprivileged PHP workers.
+# I used AI explanations and suggestions to help with this part: stage the public CA for Apache's unprivileged PHP workers.
 set -eu
 certificate_source="${DB_SSLROOTCERT:-/etc/secrets/supabase-ca.crt}"
 certificate_target=/var/www/estelley/storage/supabase-ca.crt

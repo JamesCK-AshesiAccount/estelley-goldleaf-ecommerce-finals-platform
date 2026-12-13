@@ -1,6 +1,6 @@
 # CS442 submission checklist
 
-AI-assisted checklist based only on the four screenshots from 9 December at 22:56:07, 22:56:18, 22:57:37 and 22:57:46. Due 13 December 2026, no late submission; exact cutoff not shown.
+I used AI to help me understand and organise this checklist from the four screenshots from 9 December at 22:56:07, 22:56:18, 22:57:37 and 22:57:46. Due 13 December 2026, no late submission; exact cutoff not shown.
 
 ## Canvas package
 

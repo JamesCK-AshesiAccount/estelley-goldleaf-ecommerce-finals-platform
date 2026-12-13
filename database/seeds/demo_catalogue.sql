@@ -1,4 +1,4 @@
--- AI-assisted demonstration data only. These are not confirmed prices or inventory.
+-- I used AI explanations and suggestions to help with this part: demonstration data only. These are not confirmed prices or inventory.
 INSERT INTO estelley.categories (name, slug) VALUES
     ('Medical equipment', 'medical-equipment'),
     ('Healthcare supplies', 'healthcare-supplies'),

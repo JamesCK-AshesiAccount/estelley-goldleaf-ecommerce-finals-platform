@@ -3,7 +3,7 @@ declare(strict_types=1);
 namespace App\Services;
 use App\Models\PaymentRepository;
 
-// AI-assisted signature verification and durable event queuing. No raw card payload is saved.
+// I used AI explanations and suggestions to help with this part: signature verification and durable event queuing. No raw card payload is saved.
 final class PaystackWebhook
 {
     public static function valid(string $body, ?string $modern, ?string $legacy, string $testKey, string $signingSecret, ?int $now = null): bool

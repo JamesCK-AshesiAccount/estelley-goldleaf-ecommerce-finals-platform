@@ -1,4 +1,4 @@
--- AI-assisted management controls: preserve stock and detect stale product edits.
+-- I used AI explanations and suggestions to help with this part: management controls: preserve stock and detect stale product edits.
 ALTER TABLE estelley.products ADD COLUMN version INTEGER NOT NULL DEFAULT 1 CHECK (version > 0);
 ALTER TABLE estelley.orders ADD COLUMN fulfillment_status VARCHAR(20) NOT NULL DEFAULT 'unfulfilled'
     CHECK (fulfillment_status IN ('unfulfilled', 'processing', 'dispatched', 'delivered'));

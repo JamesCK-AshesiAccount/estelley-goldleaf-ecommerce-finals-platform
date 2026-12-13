@@ -1,5 +1,5 @@
 <?php
-// AI-assisted homepage edit: fewer sections, service-specific routes and clear next steps.
+// I used AI explanations and suggestions to help with this part: homepage edit: fewer sections, service-specific routes and clear next steps.
 use App\Core\{Security,Money};
 $homepage=true; require __DIR__.'/catalogue/header.php';
 $cards=[

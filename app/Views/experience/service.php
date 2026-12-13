@@ -1,5 +1,5 @@
 <?php
-// AI-assisted source; student edits and contribution evidence are recorded in docs/CONTRIBUTIONS.md.
+// I used AI to help me understand and draft this file, then copied, edited or reworked its suggestions as needed. My contribution notes are in docs/CONTRIBUTIONS.md.
 
 use App\Core\{Security,Money}; use App\Services\{CareGuide,CareService}; require dirname(__DIR__).'/catalogue/header.php';
 $booking='/care/request?'.http_build_query(['service_slug'=>$slug]+(isset($_GET['for'])&&is_string($_GET['for'])?['booking_for'=>$_GET['for']]:[]));

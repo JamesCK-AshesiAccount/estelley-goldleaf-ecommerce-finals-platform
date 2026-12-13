@@ -1,5 +1,5 @@
 <?php
-// AI-assisted catalogue form and product grid. Escape values as they enter HTML.
+// I used AI explanations and suggestions to help with this part: catalogue form and product grid. Escape values as they enter HTML.
 use App\Core\{Security, Money};
 use App\Services\CatalogueFilters;
 require __DIR__ . '/header.php';

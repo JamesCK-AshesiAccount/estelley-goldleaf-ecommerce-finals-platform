@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted tests: real service transactions, isolated fixtures and ownership checks.
+// I used AI explanations and suggestions to help with this part: tests: real service transactions, isolated fixtures and ownership checks.
 ob_start();
 require dirname(__DIR__) . '/bootstrap.php';
 use App\Core\{Config, Database, Security, SessionCart, Router, ValidationException};

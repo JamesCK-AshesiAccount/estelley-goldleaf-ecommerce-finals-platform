@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-// AI-assisted service and quote tests. The gateway is fake; all fixtures are fictional.
+// I used AI explanations and suggestions to help with this part: service and quote tests. The gateway is fake; all fixtures are fictional.
 ob_start(); require dirname(__DIR__).'/bootstrap.php'; require __DIR__.'/support/CareTestDatabase.php';
 use App\Core\{Config,Database,Security,Router,ValidationException};
 use App\Models\{UserRepository,CareRepository,OrderRepository,PaymentRepository,AdminRepository};
