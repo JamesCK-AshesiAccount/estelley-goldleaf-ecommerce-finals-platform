@@ -1,3 +1,9 @@
+## 13 December — Live deployment verified
+
+Render successfully deployed revision 3b00052 at https://estelley-goldleaf.onrender.com. Certificate staging resolved the Supabase connection problem without weakening verify-full. Browser checks passed: database-backed shop, filter to one thermometer, product detail, add/remove cart, session continuity, checkout and administrator guest redirects, invalid login response, .env denial and SQL-path denial. Test cart was cleared; no account/order/payment was created in this smoke test.
+
+Remaining observed issues: two old order-test fixtures/category visible in catalogue; local product uploads are missing on Render and need durable storage/restoration. Authenticated end-to-end transactions, real Paystack test-mode callbacks, monitoring and full submission package remain outstanding. Updated docs/RENDER_SETUP.md with verified state.
+
 ## 13 December — Hosted certificate diagnosis
 
 First hosted build succeeded and HTTPS pages rendered, but catalogue could not connect to Supabase. Safe private logs categorised the issue as certificate-file. Verified the secret filename and configured mount path, added native PGSSLROOTCERT in Render and redeployed; problem persisted. Added deploy/start.sh to validate/stage the mounted public CA into private storage readable by Apache workers, exporting both driver/application certificate paths without reducing verify-full. Dockerfile now uses this startup script. Added safe certificate existence/readability diagnostics. Hosted verification is ongoing; no successful database connection yet claimed. Public /.env and /database/submission_schema.sql were blocked during browser checks.

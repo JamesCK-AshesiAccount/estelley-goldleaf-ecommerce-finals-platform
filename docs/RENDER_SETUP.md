@@ -1,6 +1,6 @@
 # Render preview setup
 
-AI-assisted deployment preparation. These files are prepared, not build-verified or deployed. Docker is not installed in the current development environment.
+AI-assisted deployment preparation. Deployed to https://estelley-goldleaf.onrender.com on 13 December 2026. Render built the Docker image successfully. Docker is not installed locally. Public smoke checks passed; signed-in transaction acceptance remains outstanding.
 
 1. Publish the reviewed repository to GitHub without .env, storage contents or personal data. If publishing the parent workspace, set Render's root directory to estelley-goldleaf; if publishing the project itself, leave it empty.
 2. Create a Render Web Service from that repository, runtime Docker, Free instance. render.yaml can provision the equivalent service settings. The default container listens on port 80; Render can detect that bound port. Use /login as the HTTP health path (it does not confirm database health).
@@ -25,3 +25,11 @@ Free services sleep after 15 minutes idle and can take about a minute to resume.
 - https://render.com/docs/docker
 - https://render.com/docs/configure-environment-variables
 - https://hub.docker.com/_/php
+
+## Verified hosted deployment
+
+Runtime service: srv-dcfgrp5g1s2s73ai7cgg. Working code revision: 3b00052. Initial database connection failed with certificate-file; adding the native PostgreSQL CA variable alone did not fix it. deploy/start.sh now validates the mounted certificate, copies it into private storage readable by Apache workers and exports DB_SSLROOTCERT and PGSSLROOTCERT. verify-full remains enabled.
+
+Browser checks passed: homepage, database-backed catalogue, thermometer filter (one result), product detail, add/remove cart with CSRF/session continuity, checkout guest redirect, invalid login response, admin guest redirect, private .env denial and SQL-path denial. No account was created and no payment was made during these checks.
+
+Remaining: two old order-test products/category are visible and should be reviewed/hidden through the administrator; uploaded images are absent from ephemeral container storage and need durable storage/restoration. Full signed-in checkout, care quotation acceptance, actual Paystack test card/mobile money, callbacks/webhooks and availability monitoring remain unverified/unconfigured.
