@@ -1,3 +1,7 @@
+## 13 December — Hosted certificate diagnosis
+
+First hosted build succeeded and HTTPS pages rendered, but catalogue could not connect to Supabase. Safe private logs categorised the issue as certificate-file. Verified the secret filename and configured mount path, added native PGSSLROOTCERT in Render and redeployed; problem persisted. Added deploy/start.sh to validate/stage the mounted public CA into private storage readable by Apache workers, exporting both driver/application certificate paths without reducing verify-full. Dockerfile now uses this startup script. Added safe certificate existence/readability diagnostics. Hosted verification is ongoing; no successful database connection yet claimed. Public /.env and /database/submission_schema.sql were blocked during browser checks.
+
 ## 13 December — Render service created, build started
 
 With user authorisation, AI transferred existing database credentials, APP_KEY and Paystack test secret into Render private environment settings using a temporary import file (removed after import). No secrets were printed or committed. Imported the existing public Supabase CA as secret file supabase-ca.crt; verify-full remains enabled. Confirmed Free selected, main branch, Dockerfile path ./Dockerfile and /login health check. Removed duplicate environment rows before deployment. Service srv-dcfgrp5g1s2s73ai7cgg created at https://estelley-goldleaf.onrender.com; first build dep-dcfgrpdg1s2s73ai7du0 started from 70412d6. APP_URL matches assigned URL. Build success and hosted functionality not yet verified.

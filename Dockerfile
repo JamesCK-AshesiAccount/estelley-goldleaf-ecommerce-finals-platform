@@ -13,8 +13,10 @@ COPY public ./public
 COPY bootstrap.php ./bootstrap.php
 COPY deploy/apache.conf /etc/apache2/sites-available/000-default.conf
 COPY deploy/php.ini /usr/local/etc/php/conf.d/estelley.ini
+COPY deploy/start.sh /usr/local/bin/estelley-start
+RUN chmod 755 /usr/local/bin/estelley-start
 RUN mkdir -p storage/product-images storage/sessions \
     && chown -R www-data:www-data storage \
     && chmod -R 700 storage
 EXPOSE 80
-CMD ["apache2-foreground"]
+CMD ["/usr/local/bin/estelley-start"]

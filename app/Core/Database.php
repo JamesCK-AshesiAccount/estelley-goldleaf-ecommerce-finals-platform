@@ -44,6 +44,10 @@ final class Database
                 if (stripos($error->getMessage(), $text)!==false) { $category=$label; break; }
             }
             error_log('[Estelley] Database connection failed: '.$category);
+            if ($category === 'certificate-file' || $category === 'certificate') {
+                $certificate = Config::get('DB_SSLROOTCERT');
+                error_log('[Estelley] CA file present='.(is_file($certificate)?'yes':'no').' readable='.(is_readable($certificate)?'yes':'no'));
+            }
             throw $error;
         }
     }
